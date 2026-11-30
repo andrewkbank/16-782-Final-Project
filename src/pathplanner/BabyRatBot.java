@@ -30,6 +30,10 @@ final class BabyRatBot {
             chooseRandomTarget();
         }
 
+        // Replays only retain indicator graphics for the round in which they
+        // are emitted, so redraw the current goal every turn.
+        rc.setIndicatorDot(target, 255, 64, 255);
+
         // One target-change event is enough for the replay analyzer. Locations,
         // facing, cooldowns, and bytecodes are captured by the engine itself.
         // Staying still on this assignment round gives the benchmark an exact

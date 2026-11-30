@@ -472,6 +472,24 @@ task generateTrafficMapSuite(type: JavaExec) {
           new File(projectDir, 'reports/traffic').absolutePath]
 }
 
+task generateGeneralizationMapSuite(type: JavaExec) {
+  description 'Generates 32 held-out generalization maps across 8 unseen topologies.'
+  group 'battlecode'
+  dependsOn testClasses
+  mainClass = 'maptools.GenerateGeneralizationMapSuite'
+  classpath = sourceSets.test.runtimeClasspath
+  args = [new File(projectDir, 'maps').absolutePath]
+}
+
+task generateMultiAgentSuite(type: JavaExec) {
+  description 'Generates 6 diverse isolated multi-agent scenario maps.'
+  group 'battlecode'
+  dependsOn testClasses
+  mainClass = 'maptools.GenerateMultiAgentSuite'
+  classpath = sourceSets.test.runtimeClasspath
+  args = [new File(projectDir, 'maps').absolutePath]
+}
+
 def analysisMapName = project.findProperty('analysisMap') ?:
     project.property('maps').toString().split(',')[0]
 def analysisReplayFile = project.findProperty('analysisReplay') ?:
@@ -492,6 +510,18 @@ task analyzePaths(type: JavaExec) {
     analysisMapName,
     analysisOutputDir,
   ]
+}
+
+task auditHeuristicReplays(type: JavaExec) {
+  group 'battlecode'
+  description 'Checks matched LRTA heuristic overlays against a no-dots control replay.'
+  dependsOn testClasses
+  mainClass = 'pathanalysis.HeuristicReplayAudit'
+  classpath = sourceSets.test.runtimeClasspath
+  maxHeapSize = '2g'
+  args = [project.findProperty('heuristicReplayDir') ?: 'matches/01-lrta-heuristics/escape/Concave03_CombBays40',
+          project.findProperty('analysisMap') ?: 'Concave03_CombBays40',
+          project.findProperty('heuristicReportDir') ?: 'reports/heuristics/Concave03_CombBays40']
 }
 
 task benchmarkPaths {

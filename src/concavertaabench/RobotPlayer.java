@@ -32,9 +32,11 @@ public final class RobotPlayer {
                 } else if (!announced) {
                     navigator.reset(target);
                     rc.setIndicatorString("PATH_TARGET:" + target.x + "," + target.y);
+                    rc.setIndicatorDot(target, 255, 64, 255);
                     announced = true;
                 } else {
                     navigator.moveTo(target);
+                    rc.setIndicatorDot(target, 255, 64, 255);
                 }
             } catch (Exception e) {
                 e.printStackTrace();

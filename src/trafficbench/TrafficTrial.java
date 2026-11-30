@@ -2,6 +2,7 @@ package trafficbench;
 
 import battlecode.common.*;
 import pathplanner.BugNav;
+import hybrid.HybridNavigator;
 import rtaa.RealTimeAdaptiveAStar;
 import lrta.LearningRealTimeAStar;
 
@@ -38,6 +39,7 @@ public final class TrafficTrial {
         BugNav bug = !isKing && planner == 0 ? new BugNav(rc) : null;
         RealTimeAdaptiveAStar rtaa = !isKing && planner == 1 ? new RealTimeAdaptiveAStar(rc) : null;
         LearningRealTimeAStar lrta = !isKing && planner == 2 ? new LearningRealTimeAStar(rc) : null;
+        HybridNavigator hybrid = !isKing && planner == 3 ? new HybridNavigator(rc) : null;
         int rank = -1, built = 0;
         if (!isKing) {
             for (int i = 0; i < count(mode, left); i++) {
@@ -68,6 +70,7 @@ public final class TrafficTrial {
                             case 0 -> bug.reset();
                             case 1 -> rtaa.reset(target);
                             case 2 -> lrta.reset(target);
+                            case 3 -> hybrid.reset();
                         }
                         rc.setIndicatorString("PATH_TARGET:" + target.x + "," + target.y);
                         announced = true;
@@ -76,8 +79,10 @@ public final class TrafficTrial {
                             case 0 -> bug.moveTo(target);
                             case 1 -> rtaa.moveTo(target);
                             case 2 -> lrta.moveTo(target);
+                            case 3 -> hybrid.moveTo(target);
                         }
                     }
+                    rc.setIndicatorDot(target, 255, 64, 255);
                 }
             } catch (Exception e) {
                 e.printStackTrace();

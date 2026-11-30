@@ -1,0 +1,44 @@
+[
+  {
+    "map": "Concave03_CombBays40",
+    "reference": "analysis/concavity/concavelrtabench/Concave03_CombBays40/path-trace.csv",
+    "status": "identical",
+    "robot_turns": 1999
+  },
+  {
+    "map": "Concave06_CombBays56",
+    "reference": "analysis/concavity/concavelrtabench/Concave06_CombBays56/path-trace.csv",
+    "status": "identical",
+    "robot_turns": 1999
+  },
+  {
+    "map": "PathSuite04_Combs",
+    "reference": "analysis/lrta-intrinsics/allmaps/lrtabench/PathSuite04_Combs/path-trace.csv",
+    "status": "identical",
+    "robot_turns": 3998
+  },
+  {
+    "map": "PathSuite09_Combs",
+    "reference": "analysis/lrta-intrinsics/allmaps/lrtabench/PathSuite09_Combs/path-trace.csv",
+    "status": "identical",
+    "robot_turns": 3998
+  },
+  {
+    "map": "PathSuite14_Combs",
+    "reference": "analysis/lrta-intrinsics/allmaps/lrtabench/PathSuite14_Combs/path-trace.csv",
+    "status": "identical",
+    "robot_turns": 3998
+  },
+  {
+    "map": "PathSuite19_Combs",
+    "reference": "analysis/lrta-intrinsics/allmaps/lrtabench/PathSuite19_Combs/path-trace.csv",
+    "status": "identical",
+    "robot_turns": 3998
+  },
+  {
+    "map": "PathSuite24_Combs",
+    "reference": "analysis/lrta-intrinsics/allmaps/lrtabench/PathSuite24_Combs/path-trace.csv",
+    "status": "identical",
+    "robot_turns": 3998
+  }
+]

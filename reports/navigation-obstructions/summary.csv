@@ -1,0 +1,13 @@
+scenario,planner,robot_id,assignment_round,start_x,start_y,target_x,target_y,status,finish_round,actual_rounds,actual_steps,optimal_steps,optimal_rounds,step_detour,round_overhead,path_efficiency,observed_turns,total_bytecodes,mean_bytecodes_per_turn,max_bytecodes_in_turn,bytecodes_per_step
+king,hybrid,10525,2,4,7,0,7,reached,9,7,6,6,6,0,1,1.000000,8,49448,6181.000,10760,8241.333
+king,bugnav,10525,2,4,7,0,7,reached,8,6,6,6,6,0,0,1.000000,7,3324,474.857,649,554.000
+king,lrta,10525,2,4,7,0,7,reached,8,6,6,6,6,0,0,1.000000,7,42685,6097.857,10056,7114.167
+kingdiagonal,hybrid,10525,2,4,5,0,8,match-ended,2000,1998,1997,6,6,,,,1999,16443538,8225.882,9655,8234.120
+kingdiagonal,bugnav,10525,2,4,5,0,8,reached,8,6,6,6,6,0,0,1.000000,7,3369,481.286,687,561.500
+kingdiagonal,lrta,10525,2,4,5,0,8,match-ended,2000,1998,1998,6,6,,,,1999,15126743,7567.155,9523,7570.942
+wallgoal,hybrid,10525,2,0,5,0,4,unreachable-stalled,2000,1998,1997,,,,,,1999,24256935,12134.535,13979,12146.688
+wallgoal,bugnav,10525,2,0,5,0,4,unreachable-stalled,2000,1998,1998,,,,,,1999,1055183,527.855,674,528.120
+wallgoal,lrta,10525,2,0,5,0,4,unreachable-stalled,2000,1998,1998,,,,,,1999,30465638,15240.439,16893,15248.067
+kinggoal,hybrid,10525,2,4,7,2,7,unreachable-stalled,2000,1998,1998,,,,,,1999,14981876,7494.685,10401,7498.436
+kinggoal,bugnav,10525,2,4,7,2,7,unreachable-stalled,2000,1998,1998,,,,,,1999,1046342,523.433,724,523.695
+kinggoal,lrta,10525,2,4,7,2,7,unreachable-stalled,2000,1998,1998,,,,,,1999,12459237,6232.735,9697,6235.854

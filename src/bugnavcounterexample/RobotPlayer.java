@@ -35,7 +35,7 @@ public final class RobotPlayer {
                         rc.pickUpCheese(info.getMapLocation());
                     }
                 }
-                if (!spawned && rc.canBuildRat(spawn)) {
+                if (rc.getTeam() == Team.A && !spawned && rc.canBuildRat(spawn)) {
                     rc.buildRat(spawn);
                     spawned = true;
                 }
@@ -55,6 +55,7 @@ public final class RobotPlayer {
         boolean announced = false;
         while (true) {
             try {
+                rc.setIndicatorDot(target, 255, 64, 255);
                 if (!announced) {
                     rc.setIndicatorString("PATH_TARGET:" + target.x + "," + target.y);
                     announced = true;

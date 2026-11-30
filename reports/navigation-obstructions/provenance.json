@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-11-22T02:44:41.704Z",
+  "matches": 12,
+  "turns": 23988,
+  "peak_bytecodes": 16893,
+  "goal_counts": {
+    "reachable": 702,
+    "wall": 85,
+    "king_footprint": 13
+  },
+  "sha256": {
+    "src/navigationrepro/NavigationRepro.java": "b726d8d9d1519d8f208c6d79d99df27b44f215e69404a175e7cb28113bc3035c",
+    "src/hybrid/HybridNavigator.java": "435ccfeb1eb3fb7d62061d00ff2ff84a0c9f67ed9c5ad38a7224917bdc382e6f",
+    "src/hybrid/GuidedBugNav.java": "9a84f0d6cb03417adbad33075cdb53a031cbb5ef1434f1064b6c050e97dda45e",
+    "src/lrta/LearningRealTimeAStar.java": "1b1beb3d84134b0945731db5702f6a4719275c6d6c744f5579a28601d9bb071a",
+    "src/pathplanner/BugNav.java": "790d65bdf9cf666b237e2318b71f6bb06848b40f805b48df1970e088b0e35eaa",
+    "src/hybridbench/RobotPlayer.java": "cb004719cc0c830bacf52368fb6cf41b1b882c1b0edc41aa95c8897b8f03577a",
+    "test/pathanalysis/ObstructionGoalAudit.java": "12a5c3782bf9224b0c88e394b9a3448cd534085bf588c1d0b40a0ca94fefa859",
+    "tools/reproduce_navigation_obstructions.ps1": "5129029b0fc01ac6c5504b7159625788ceb42e318ec5f293f6e696c5875a5106",
+    "tools/analyze_navigation_obstructions.mjs": "5bb72fd41931879630acf75d8d41be510b3af86224f8d26dded3cdd557f9b6e8",
+    "maps/BugNavSingleAgentTrap.map26": "db759e7eafe102757086b46054375d56bf48dd86f6421cd113cb45bd3ba8b99c"
+  }
+}

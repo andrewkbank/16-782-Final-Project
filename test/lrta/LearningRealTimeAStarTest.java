@@ -1,7 +1,10 @@
 package lrta;
 
+import battlecode.common.Direction;
+import battlecode.common.MapInfo;
 import battlecode.common.MapLocation;
 import battlecode.common.RobotController;
+import battlecode.common.TrapType;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
@@ -193,5 +196,77 @@ public class LearningRealTimeAStarTest {
         assertEquals(1, heuristic.invoke(planner, 0));
         assertEquals(0, heuristic.invoke(planner, 9)); // goal h=0 is a valid cached entry
         assertEquals(1, ((StringBuilder) field(planner, "adaptiveHeuristic")).charAt(9));
+    }
+
+    @Test
+    public void blindSpotCanMoveAndPostTurnSensingUpdateTerrainSafely() throws Exception {
+        MapLocation pos = new MapLocation(2, 2);
+        Direction[] facing = {Direction.NORTH};
+        boolean[] moveReady = {true};
+        int[] senseCalls = {0};
+        // North (2,3) is sensed; South (2,1) is blind & blocked; East (3,2) is blind & open;
+        // West (1,2) was previously sensed passable, now blind & blocked by a robot.
+        MapLocation north = new MapLocation(2, 3);
+        MapLocation south = new MapLocation(2, 1);
+        MapLocation east = new MapLocation(3, 2);
+        MapLocation west = new MapLocation(1, 2);
+        RobotController rc = (RobotController) Proxy.newProxyInstance(
+                RobotController.class.getClassLoader(), new Class<?>[]{RobotController.class},
+                (proxy, method, args) -> switch (method.getName()) {
+                    case "getMapWidth", "getMapHeight" -> 8;
+                    case "getLocation" -> pos;
+                    case "getDirection" -> facing[0];
+                    case "isMovementReady" -> moveReady[0];
+                    case "isTurningReady" -> true;
+                    case "canTurn" -> true;
+                    case "onTheMap" -> {
+                        MapLocation loc = (MapLocation) args[0];
+                        yield loc.x >= 0 && loc.x < 8 && loc.y >= 0 && loc.y < 8;
+                    }
+                    case "canSenseLocation" -> north.equals(args[0]);
+                    case "senseNearbyMapInfos" -> {
+                        senseCalls[0]++;
+                        if (facing[0] == Direction.EAST) {
+                            yield new MapInfo[]{new MapInfo(east, true, null, false, false, 0, TrapType.NONE, false)};
+                        }
+                        yield new MapInfo[]{new MapInfo(north, true, null, false, false, 0, TrapType.NONE, false)};
+                    }
+                    case "canMove" -> args[0] == Direction.EAST;
+                    case "canMoveForward" -> true;
+                    case "turn" -> {
+                        facing[0] = (Direction) args[0];
+                        yield null;
+                    }
+                    case "moveForward" -> null;
+                    default -> throw new UnsupportedOperationException(method.getName());
+                });
+        LearningRealTimeAStar planner = new LearningRealTimeAStar(rc);
+        byte[] terrain = (byte[]) field(planner, "terrain");
+        terrain[west.y * 8 + west.x] = 1; // previously sensed passable
+
+        Method observe = planner.getClass().getDeclaredMethod("observeTerrain");
+        observe.setAccessible(true);
+
+        // When movement is not ready, blind spots should not be marked from canMove.
+        moveReady[0] = false;
+        observe.invoke(planner);
+        assertEquals(1, terrain[north.y * 8 + north.x]);
+        assertEquals(0, terrain[south.y * 8 + south.x]);
+        assertEquals(0, terrain[east.y * 8 + east.x]);
+        assertEquals(1, terrain[west.y * 8 + west.x]);
+
+        // When movement is ready, unknown blind spots use canMove, while known PASSABLE stays 1.
+        moveReady[0] = true;
+        observe.invoke(planner);
+        assertEquals(3, terrain[south.y * 8 + south.x]); // BLIND_BLOCKED
+        assertEquals(1, terrain[east.y * 8 + east.x]);  // PASSABLE
+        assertEquals(1, terrain[west.y * 8 + west.x]);  // preserved PASSABLE
+
+        // Turning in step() should trigger post-turn senseNearbyMapInfos().
+        int callsBeforeStep = senseCalls[0];
+        Method step = planner.getClass().getDeclaredMethod("step", Direction.class);
+        step.setAccessible(true);
+        assertTrue((boolean) step.invoke(planner, Direction.EAST));
+        assertEquals(callsBeforeStep + 1, senseCalls[0]);
     }
 }

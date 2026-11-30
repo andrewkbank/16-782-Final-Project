@@ -1,0 +1,128 @@
+{
+  "matches": 83,
+  "observed_turns": 273727,
+  "peak_bytecodes": 14185,
+  "groups": [
+    {
+      "group": "suite",
+      "matches": 40,
+      "assignments": 800,
+      "reachable": 702,
+      "reached": 683,
+      "invalid": 98,
+      "failed_reachable": 19,
+      "stretch": 1.42848,
+      "peak_bytecodes": 14185,
+      "active_bytecodes_per_turn": 10832.032956304321
+    },
+    {
+      "group": "escape",
+      "matches": 8,
+      "assignments": 8,
+      "reachable": 8,
+      "reached": 8,
+      "invalid": 0,
+      "failed_reachable": 0,
+      "stretch": 1.135135135135135,
+      "peak_bytecodes": 12999,
+      "active_bytecodes_per_turn": 11007.6796875
+    },
+    {
+      "group": "concave-fixed",
+      "matches": 8,
+      "assignments": 160,
+      "reachable": 149,
+      "reached": 141,
+      "invalid": 11,
+      "failed_reachable": 8,
+      "stretch": 1.5526489338316114,
+      "peak_bytecodes": 14046,
+      "active_bytecodes_per_turn": 11356.073057701045
+    },
+    {
+      "group": "traffic",
+      "matches": 20,
+      "assignments": 80,
+      "reachable": 80,
+      "reached": 80,
+      "invalid": 0,
+      "failed_reachable": 0,
+      "stretch": 1.5368474923234392,
+      "peak_bytecodes": 13899,
+      "active_bytecodes_per_turn": 11114.843481032834
+    },
+    {
+      "group": "trap",
+      "matches": 1,
+      "assignments": 1,
+      "reachable": 1,
+      "reached": 1,
+      "invalid": 0,
+      "failed_reachable": 0,
+      "stretch": 1,
+      "peak_bytecodes": 7110,
+      "active_bytecodes_per_turn": 5600
+    },
+    {
+      "group": "obstruction",
+      "matches": 4,
+      "assignments": 4,
+      "reachable": 2,
+      "reached": 1,
+      "invalid": 2,
+      "failed_reachable": 1,
+      "stretch": 1,
+      "peak_bytecodes": 13979,
+      "active_bytecodes_per_turn": 9280.898751040799
+    },
+    {
+      "group": "special-fixed",
+      "matches": 2,
+      "assignments": 40,
+      "reachable": 36,
+      "reached": 36,
+      "invalid": 4,
+      "failed_reachable": 0,
+      "stretch": 1.4056437389770724,
+      "peak_bytecodes": 13918,
+      "active_bytecodes_per_turn": 10120.326617826619
+    }
+  ],
+  "families": [
+    {
+      "family": "Staggered",
+      "reached": 137,
+      "reachable": 139,
+      "invalid": 21,
+      "stretch": 1.3080704629250308
+    },
+    {
+      "family": "Rooms",
+      "reached": 134,
+      "reachable": 137,
+      "invalid": 23,
+      "stretch": 1.0200170357751277
+    },
+    {
+      "family": "Rings",
+      "reached": 142,
+      "reachable": 143,
+      "invalid": 17,
+      "stretch": 1.1111111111111112
+    },
+    {
+      "family": "Combs",
+      "reached": 136,
+      "reachable": 146,
+      "invalid": 14,
+      "stretch": 1.8539282990083905
+    },
+    {
+      "family": "Spirals",
+      "reached": 134,
+      "reachable": 137,
+      "invalid": 23,
+      "stretch": 1.709457152611813
+    }
+  ]
+}

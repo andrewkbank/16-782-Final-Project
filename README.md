@@ -133,6 +133,72 @@ Learning revisits those expanded nodes and is included in bytecode usage, but
 is not counted as additional distinct expansions. Production `lrta` does not
 emit this extra profiling indicator.
 
+### Hybrid Bugnav / LSS-LRTA* (`hybrid`)
+
+`src/hybrid/HybridNavigator.java` runs a complete bounded LSS-LRTA* search and
+learning backup before movement, then normally delegates movement to a separate
+Bugnav variant. Search also runs during movement cooldown, with an additional
+3,500-bytecode reserve for arbitration and Bugnav. The existing allocation cap
+is 32 expansions; the available budget usually stops search earlier.
+
+At each new obstacle encounter, the hybrid compares the learned heuristic of
+the first executable clockwise and counterclockwise candidates. Equal values
+use squared distance to the goal, then the original deterministic tie-break.
+The chosen side remains fixed within the encounter except for the inherited
+map-edge handling. Bugnav resets end the encounter. A direct-address loop-state
+table avoids the original HashSet's collision/resize bytecode spikes.
+
+Recovery triggers are: repeated Bugnav state; exhausted direction scan despite
+an executable alternative; two confirmed robot-blocked decisions (one initial
+wait); third entry into a cell in a rolling 16-move history without new best
+goal-distance progress; or two unexplained eligible stationary attempts.
+Cooldown and turn-only actions do not count as stationary failures. History
+survives Bugnav resets but clears when the robot reaches a new best squared
+distance. Distance stagnation alone never triggers recovery.
+
+LRTA* recovery retains learned values, executes at least four successful moves
+(eight for a second recovery), and returns to freshly reset Bugnav only after
+leaving the trigger region and observing three consecutive moved-to positions
+with a clear, sensed goal-directed neighbor. A third recovery retains LRTA*
+control until the target changes. Temporary robot occupancy is not inserted as
+permanent terrain. The production hybrid explorer also keeps an occupied goal
+instead of immediately choosing another random destination.
+
+Run the explorer with:
+
+```powershell
+.\gradlew.bat run '-PteamA=hybrid' '-PteamB=hybrid'
+```
+
+The reproducible comparison reruns all three planners: 40 fixed-target maps,
+eight fresh concave/open escapes, five traffic patterns on four maps, and the
+single-agent boundary trap (207 matches). Outputs are isolated from earlier
+benchmarks. Fixed-target schedules match, but later episode start positions can
+differ; fresh escapes, traffic, and the boundary trap pair starts and goals.
+
+```powershell
+.\tools\benchmark_hybrid.ps1
+# Smaller development run (36 matches), in separate output directories:
+.\tools\benchmark_hybrid.ps1 -Smoke -OutputRoot analysis/hybrid-smoke -ReportRoot reports/hybrid-smoke
+```
+
+See [the hybrid benchmark report](reports/hybrid/README.md) and
+[aggregate measurements](reports/hybrid/aggregate.csv). Per-turn traces and logs
+are under `analysis/hybrid/`; replays use the `matches/hybrid-` prefix.
+
+[Fresh hybrid rerun and visual analysis](reports/hybrid-rerun-2026-11-21/README.md) covers 83 fresh matches, per-map charts, and recorded route comparisons.
+
+### Known king-obstruction regression and invalid goals
+
+A controlled diagonal approach to a stationary king reproduces a two-cell cycle
+in the hybrid's LRTA* recovery and standalone LRTA*, while Bugnav reaches the
+same reachable goal in six moves. The fixed-schedule goal audit also finds 85
+wall goals and 13 king-footprint goals among 800 assignments per planner; these
+were excluded from the reachable completion denominator but still consumed
+benchmark time. See [the reproduction report](reports/navigation-obstructions/README.md)
+for replays, root causes, and the outstanding fixes. Run
+`tools/reproduce_navigation_obstructions.ps1` to reproduce all 12 cases.
+
 ## Test maps
 
 | Map | Purpose |
@@ -198,7 +264,8 @@ and accumulated terrain knowledge can differ in that exploration test.
 Run `tools/benchmark_concavity.ps1` from PowerShell to regenerate the maps,
 run all 64 matches, and produce `reports/concavity/*comparison.csv` plus the
 per-episode source summaries in `reports/concavity/segments/`. Replays are
-saved as `matches/concavity-<bot>-on-<map>.bc26`; full traces remain under
+saved as `matches/concavity-<bot>-on-<map>.bc26` by the benchmark runner, then
+filed under `matches/20-concavity/<bot>/` by `tools/organize_replays.ps1`; full traces remain under
 `analysis/concavity/`. `node tools/analyze_concavity.mjs` recomputes the reports
 and checks starts/goals, independent generator/replay BFS agreement, movement
 counts, shared target schedules, and complete observation horizons.
@@ -349,9 +416,11 @@ Results: [per-trial comparison](reports/traffic/trials.csv),
 [aggregates](reports/traffic/aggregate.csv).
 Reproduce with `tools/benchmark_traffic.ps1`. For replay inspection, the
 one-lane eight-robot files are
-`matches/traffic-trafficbugnavopposed8-on-Traffic01_SingleLane.bc26`,
-`matches/traffic-trafficrtaaopposed8-on-Traffic01_SingleLane.bc26`, and
-`matches/traffic-trafficlrtaopposed8-on-Traffic01_SingleLane.bc26`.
+`matches/30-traffic/trafficbugnavopposed8/traffic-trafficbugnavopposed8-on-Traffic01_SingleLane.bc26`,
+`matches/30-traffic/trafficrtaaopposed8/traffic-trafficrtaaopposed8-on-Traffic01_SingleLane.bc26`, and
+`matches/30-traffic/trafficlrtaopposed8/traffic-trafficlrtaopposed8-on-Traffic01_SingleLane.bc26`.
+The traffic runner initially writes top-level replays; run the organizer after
+new experiments to file them in these folders without overwriting older runs.
 
 ### BugNav and Bug2 on the concave suite (2026-11-14)
 
@@ -812,6 +881,38 @@ For team A, the baby starts at `(0,5)`, targets `(0,2)`, and has walls at
 The Ivan-derived module repeatedly flips its wall-following side when candidate
 directions extend beyond the map boundary. Classical Bug2 preserves its
 boundary-following orientation and completes the optimal route.
+
+## LRTA heuristic debugging replays
+
+The comb maps have matching full-map and updates-only indicator replays under
+`matches/01-lrta-heuristics/`. Start with
+`escape/Concave03_CombBays40/01-full.bc26`, then open `02-updates.bc26` at the
+same rounds. The large comb is in `escape/Concave06_CombBays56/`; all eight
+original comb maps are under `fixed-schedule/`. Each folder also contains a
+`00-control.bc26` with no drawing for equivalence checks.
+
+Select the team-A baby and enable indicator dots/lines. Blue dots have lower
+heuristic values than the search origin, white equal, and red higher. The
+scale is local to each frame (`h - h0`, saturated at +/-8), with exact `h0`
+and neighbor values in the indicator text. Known walls are gray. White lines
+trace the chosen lookahead path, cyan shows the actual step, and a magenta
+cross marks the goal. Dots show **post-backup** values; frontier `g/h/f` in
+the text are the **pre-backup** values used for selecting that path.
+
+Updates-only dots mean actual numeric increases, excluding target resets and
+initial caching of default distance estimates. Drawing runs through a
+bytecode-exempt `debug_` method, reads the heuristic cache without modifying it,
+and leaves the production search loops unchanged. Replay audits compare
+movement, cooldowns, bytecodes, search/heuristic metadata, full coverage, and
+update-dot counts/colors across all three modes. A separate historical trace
+check verifies that the generated controls follow the original benchmark routes.
+
+See the [viewing guide and legend](reports/heuristics/README.md) for exact
+semantics and suggested rounds. The replay library is indexed in
+`matches/README.md`, with a machine-readable catalog and old-to-new path map
+under `reports/replay-catalog.json` and `reports/replay-relocations.json`.
+The organizer preserves all replays and filenames, verifies moved-file hashes,
+and versions a destination name if a later rerun would collide.
 
 ## Commands
 

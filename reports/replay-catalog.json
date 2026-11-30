@@ -1,0 +1,3498 @@
+﻿[
+    {
+        "ReplayPath":  "matches/00-presentation/01-baseline/01-bugnav-normal-BugNavTest.bc26",
+        "Bytes":  87751
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/01-baseline/02-bugnav-normal-PathSuite02_Rooms.bc26",
+        "Bytes":  97611
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/02-bugnav-shortcomings/01-multiagent-platoon8-Traffic01_SingleLane.bc26",
+        "Bytes":  44911
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/02-bugnav-shortcomings/02-multiagent-opposed8-Traffic01_SingleLane.bc26",
+        "Bytes":  42313
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/02-bugnav-shortcomings/03-multiagent-opposed8-Traffic02_PassingBays.bc26",
+        "Bytes":  42207
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/02-bugnav-shortcomings/04-comb-teeth-PathSuite04_Combs.bc26",
+        "Bytes":  94358
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/02-bugnav-shortcomings/05-comb-teeth-PathSuite09_Combs.bc26",
+        "Bytes":  93617
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/02-bugnav-shortcomings/06-comb-teeth-PathSuite24_Combs.bc26",
+        "Bytes":  95177
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/02-bugnav-shortcomings/07-corridors-BugNavAdversarial.bc26",
+        "Bytes":  95240
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/02-bugnav-shortcomings/08-fixed-schedule-PathSuite04_Combs.bc26",
+        "Bytes":  80996
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/02-bugnav-shortcomings/09-static-edge-trap-BugNavSingleAgentTrap.bc26",
+        "Bytes":  75302
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/01-rtaa-comb-PathSuite04_Combs.bc26",
+        "Bytes":  89227
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/02-lrta-comb-PathSuite04_Combs.bc26",
+        "Bytes":  90117
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/03-rtaa-comb-PathSuite09_Combs.bc26",
+        "Bytes":  88797
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/04-lrta-comb-PathSuite09_Combs.bc26",
+        "Bytes":  89359
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/05-rtaa-comb-PathSuite24_Combs.bc26",
+        "Bytes":  90763
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/06-lrta-comb-PathSuite24_Combs.bc26",
+        "Bytes":  91179
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/07-rtaa-corridors-BugNavAdversarial.bc26",
+        "Bytes":  91112
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/08-lrta-corridors-BugNavAdversarial.bc26",
+        "Bytes":  91378
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/09-rtaa-fixed-schedule-PathSuite04_Combs.bc26",
+        "Bytes":  82108
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/10-lrta-fixed-schedule-PathSuite04_Combs.bc26",
+        "Bytes":  90566
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/11-rtaa-multiagent-platoon8-Traffic01_SingleLane.bc26",
+        "Bytes":  44925
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/12-lrta-multiagent-platoon8-Traffic01_SingleLane.bc26",
+        "Bytes":  44869
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/13-rtaa-multiagent-opposed8-Traffic01_SingleLane.bc26",
+        "Bytes":  42518
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/14-lrta-multiagent-opposed8-Traffic01_SingleLane.bc26",
+        "Bytes":  42527
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/15-rtaa-multiagent-opposed8-Traffic02_PassingBays.bc26",
+        "Bytes":  41703
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/03-rtaa-lrta-on-bugnav-trouble-maps/16-lrta-multiagent-opposed8-Traffic02_PassingBays.bc26",
+        "Bytes":  41678
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/01-rtaa-trap-Concave01_WideU40.bc26",
+        "Bytes":  80277
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/02-lrta-trap-Concave01_WideU40.bc26",
+        "Bytes":  78650
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/03-bugnav-reference-Concave01_WideU40.bc26",
+        "Bytes":  76487
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/04-rtaa-unsolved-trap-Concave04_WideU56.bc26",
+        "Bytes":  88617
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/05-lrta-slow-escape-Concave04_WideU56.bc26",
+        "Bytes":  86959
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/06-rtaa-unsolved-trap-Concave05_Bottle56.bc26",
+        "Bytes":  88698
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/07-lrta-slow-escape-Concave05_Bottle56.bc26",
+        "Bytes":  85310
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/08-rtaa-comb-trap-Concave06_CombBays56.bc26",
+        "Bytes":  84759
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/09-lrta-second-bay-detour-Concave06_CombBays56.bc26",
+        "Bytes":  80612
+    },
+    {
+        "ReplayPath":  "matches/00-presentation/04-rtaa-lrta-shortcomings-trap-maps/10-bugnav-reference-Concave06_CombBays56.bc26",
+        "Bytes":  76645
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/escape/Concave03_CombBays40/00-control.bc26",
+        "Bytes":  81728
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/escape/Concave03_CombBays40/01-full.bc26",
+        "Bytes":  978322
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/escape/Concave03_CombBays40/02-updates.bc26",
+        "Bytes":  86888
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/escape/Concave06_CombBays56/00-control.bc26",
+        "Bytes":  107284
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/escape/Concave06_CombBays56/01-full.bc26",
+        "Bytes":  22791264
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/escape/Concave06_CombBays56/02-updates.bc26",
+        "Bytes":  141916
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite04_Combs/00-control.bc26",
+        "Bytes":  118527
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite04_Combs/01-full.bc26",
+        "Bytes":  1660872
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite04_Combs/02-updates.bc26",
+        "Bytes":  156020
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite09_Combs/00-control.bc26",
+        "Bytes":  135939
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite09_Combs/01-full.bc26",
+        "Bytes":  3402114
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite09_Combs/02-updates.bc26",
+        "Bytes":  188185
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite14_Combs/00-control.bc26",
+        "Bytes":  111320
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite14_Combs/01-full.bc26",
+        "Bytes":  1256777
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite14_Combs/02-updates.bc26",
+        "Bytes":  139444
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite19_Combs/00-control.bc26",
+        "Bytes":  95886
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite19_Combs/01-full.bc26",
+        "Bytes":  816020
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite19_Combs/02-updates.bc26",
+        "Bytes":  106300
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite24_Combs/00-control.bc26",
+        "Bytes":  95352
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite24_Combs/01-full.bc26",
+        "Bytes":  583254
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite24_Combs/02-updates.bc26",
+        "Bytes":  105088
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite29_Combs/00-control.bc26",
+        "Bytes":  97142
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite29_Combs/01-full.bc26",
+        "Bytes":  820154
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite29_Combs/02-updates.bc26",
+        "Bytes":  113235
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite34_Combs/00-control.bc26",
+        "Bytes":  104972
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite34_Combs/01-full.bc26",
+        "Bytes":  1162390
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite34_Combs/02-updates.bc26",
+        "Bytes":  125305
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite39_Combs/00-control.bc26",
+        "Bytes":  93270
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite39_Combs/01-full.bc26",
+        "Bytes":  556720
+    },
+    {
+        "ReplayPath":  "matches/01-lrta-heuristics/fixed-schedule/PathSuite39_Combs/02-updates.bc26",
+        "Bytes":  100276
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bug2bench/concavity-bug2bench-on-Concave01_WideU40.bc26",
+        "Bytes":  82781
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bug2bench/concavity-bug2bench-on-Concave02_Bottle40.bc26",
+        "Bytes":  82855
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bug2bench/concavity-bug2bench-on-Concave03_CombBays40.bc26",
+        "Bytes":  81181
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bug2bench/concavity-bug2bench-on-Concave04_WideU56.bc26",
+        "Bytes":  83883
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bug2bench/concavity-bug2bench-on-Concave05_Bottle56.bc26",
+        "Bytes":  84819
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bug2bench/concavity-bug2bench-on-Concave06_CombBays56.bc26",
+        "Bytes":  85192
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bug2bench/concavity-bug2bench-on-Concave07_Open40.bc26",
+        "Bytes":  78022
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bug2bench/concavity-bug2bench-on-Concave08_Open56.bc26",
+        "Bytes":  78266
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bugnavbench/concavity-bugnavbench-on-Concave01_WideU40.bc26",
+        "Bytes":  81792
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bugnavbench/concavity-bugnavbench-on-Concave02_Bottle40.bc26",
+        "Bytes":  82306
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bugnavbench/concavity-bugnavbench-on-Concave03_CombBays40.bc26",
+        "Bytes":  81064
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bugnavbench/concavity-bugnavbench-on-Concave04_WideU56.bc26",
+        "Bytes":  82819
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bugnavbench/concavity-bugnavbench-on-Concave05_Bottle56.bc26",
+        "Bytes":  83191
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bugnavbench/concavity-bugnavbench-on-Concave06_CombBays56.bc26",
+        "Bytes":  84187
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bugnavbench/concavity-bugnavbench-on-Concave07_Open40.bc26",
+        "Bytes":  77912
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/bugnavbench/concavity-bugnavbench-on-Concave08_Open56.bc26",
+        "Bytes":  78295
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebug2bench/concavity-concavebug2bench-on-Concave01_WideU40.bc26",
+        "Bytes":  65208
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebug2bench/concavity-concavebug2bench-on-Concave02_Bottle40.bc26",
+        "Bytes":  65320
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebug2bench/concavity-concavebug2bench-on-Concave03_CombBays40.bc26",
+        "Bytes":  64500
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebug2bench/concavity-concavebug2bench-on-Concave04_WideU56.bc26",
+        "Bytes":  65406
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebug2bench/concavity-concavebug2bench-on-Concave05_Bottle56.bc26",
+        "Bytes":  65529
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebug2bench/concavity-concavebug2bench-on-Concave06_CombBays56.bc26",
+        "Bytes":  65749
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebug2bench/concavity-concavebug2bench-on-Concave07_Open40.bc26",
+        "Bytes":  65130
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebug2bench/concavity-concavebug2bench-on-Concave08_Open56.bc26",
+        "Bytes":  65171
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebugnavbench/concavity-concavebugnavbench-on-Concave01_WideU40.bc26",
+        "Bytes":  65226
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebugnavbench/concavity-concavebugnavbench-on-Concave02_Bottle40.bc26",
+        "Bytes":  65352
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebugnavbench/concavity-concavebugnavbench-on-Concave03_CombBays40.bc26",
+        "Bytes":  64297
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebugnavbench/concavity-concavebugnavbench-on-Concave04_WideU56.bc26",
+        "Bytes":  65432
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebugnavbench/concavity-concavebugnavbench-on-Concave05_Bottle56.bc26",
+        "Bytes":  65574
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebugnavbench/concavity-concavebugnavbench-on-Concave06_CombBays56.bc26",
+        "Bytes":  65429
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebugnavbench/concavity-concavebugnavbench-on-Concave07_Open40.bc26",
+        "Bytes":  65130
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavebugnavbench/concavity-concavebugnavbench-on-Concave08_Open56.bc26",
+        "Bytes":  65171
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavelrtabench/concavity-concavelrtabench-on-Concave01_WideU40.bc26",
+        "Bytes":  67827
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavelrtabench/concavity-concavelrtabench-on-Concave02_Bottle40.bc26",
+        "Bytes":  67295
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavelrtabench/concavity-concavelrtabench-on-Concave03_CombBays40.bc26",
+        "Bytes":  65092
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavelrtabench/concavity-concavelrtabench-on-Concave04_WideU56.bc26",
+        "Bytes":  74884
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavelrtabench/concavity-concavelrtabench-on-Concave05_Bottle56.bc26",
+        "Bytes":  74446
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavelrtabench/concavity-concavelrtabench-on-Concave06_CombBays56.bc26",
+        "Bytes":  74311
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavelrtabench/concavity-concavelrtabench-on-Concave07_Open40.bc26",
+        "Bytes":  65148
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavelrtabench/concavity-concavelrtabench-on-Concave08_Open56.bc26",
+        "Bytes":  65205
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavertaabench/concavity-concavertaabench-on-Concave01_WideU40.bc26",
+        "Bytes":  68994
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavertaabench/concavity-concavertaabench-on-Concave02_Bottle40.bc26",
+        "Bytes":  68074
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavertaabench/concavity-concavertaabench-on-Concave03_CombBays40.bc26",
+        "Bytes":  65735
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavertaabench/concavity-concavertaabench-on-Concave04_WideU56.bc26",
+        "Bytes":  77266
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavertaabench/concavity-concavertaabench-on-Concave05_Bottle56.bc26",
+        "Bytes":  77425
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavertaabench/concavity-concavertaabench-on-Concave06_CombBays56.bc26",
+        "Bytes":  73464
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavertaabench/concavity-concavertaabench-on-Concave07_Open40.bc26",
+        "Bytes":  65148
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/concavertaabench/concavity-concavertaabench-on-Concave08_Open56.bc26",
+        "Bytes":  65207
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/lrtabench/concavity-lrtabench-on-Concave01_WideU40.bc26",
+        "Bytes":  105089
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/lrtabench/concavity-lrtabench-on-Concave02_Bottle40.bc26",
+        "Bytes":  105304
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/lrtabench/concavity-lrtabench-on-Concave03_CombBays40.bc26",
+        "Bytes":  103832
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/lrtabench/concavity-lrtabench-on-Concave04_WideU56.bc26",
+        "Bytes":  106174
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/lrtabench/concavity-lrtabench-on-Concave05_Bottle56.bc26",
+        "Bytes":  106776
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/lrtabench/concavity-lrtabench-on-Concave06_CombBays56.bc26",
+        "Bytes":  108582
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/lrtabench/concavity-lrtabench-on-Concave07_Open40.bc26",
+        "Bytes":  94154
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/lrtabench/concavity-lrtabench-on-Concave08_Open56.bc26",
+        "Bytes":  94690
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/rtaabench/concavity-rtaabench-on-Concave01_WideU40.bc26",
+        "Bytes":  90266
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/rtaabench/concavity-rtaabench-on-Concave02_Bottle40.bc26",
+        "Bytes":  91410
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/rtaabench/concavity-rtaabench-on-Concave03_CombBays40.bc26",
+        "Bytes":  86395
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/rtaabench/concavity-rtaabench-on-Concave04_WideU56.bc26",
+        "Bytes":  88199
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/rtaabench/concavity-rtaabench-on-Concave05_Bottle56.bc26",
+        "Bytes":  88833
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/rtaabench/concavity-rtaabench-on-Concave06_CombBays56.bc26",
+        "Bytes":  91434
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/rtaabench/concavity-rtaabench-on-Concave07_Open40.bc26",
+        "Bytes":  78652
+    },
+    {
+        "ReplayPath":  "matches/20-concavity/rtaabench/concavity-rtaabench-on-Concave08_Open56.bc26",
+        "Bytes":  78982
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavopposed2/traffic-trafficbugnavopposed2-on-Traffic01_SingleLane.bc26",
+        "Bytes":  23900
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavopposed2/traffic-trafficbugnavopposed2-on-Traffic02_PassingBays.bc26",
+        "Bytes":  23922
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavopposed2/traffic-trafficbugnavopposed2-on-Traffic03_Width3.bc26",
+        "Bytes":  23761
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavopposed2/traffic-trafficbugnavopposed2-on-Traffic04_Width5.bc26",
+        "Bytes":  23751
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavopposed8/traffic-trafficbugnavopposed8-on-Traffic01_SingleLane.bc26",
+        "Bytes":  41314
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavopposed8/traffic-trafficbugnavopposed8-on-Traffic02_PassingBays.bc26",
+        "Bytes":  41198
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavopposed8/traffic-trafficbugnavopposed8-on-Traffic03_Width3.bc26",
+        "Bytes":  39656
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavopposed8/traffic-trafficbugnavopposed8-on-Traffic04_Width5.bc26",
+        "Bytes":  39623
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavplatoon8/traffic-trafficbugnavplatoon8-on-Traffic01_SingleLane.bc26",
+        "Bytes":  40715
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavplatoon8/traffic-trafficbugnavplatoon8-on-Traffic02_PassingBays.bc26",
+        "Bytes":  40719
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavplatoon8/traffic-trafficbugnavplatoon8-on-Traffic03_Width3.bc26",
+        "Bytes":  40130
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavplatoon8/traffic-trafficbugnavplatoon8-on-Traffic04_Width5.bc26",
+        "Bytes":  40040
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavsolo/traffic-trafficbugnavsolo-on-Traffic01_SingleLane.bc26",
+        "Bytes":  20838
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavsolo/traffic-trafficbugnavsolo-on-Traffic02_PassingBays.bc26",
+        "Bytes":  20840
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavsolo/traffic-trafficbugnavsolo-on-Traffic03_Width3.bc26",
+        "Bytes":  20832
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavsolo/traffic-trafficbugnavsolo-on-Traffic04_Width5.bc26",
+        "Bytes":  20818
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavsolob/traffic-trafficbugnavsolob-on-Traffic01_SingleLane.bc26",
+        "Bytes":  21359
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavsolob/traffic-trafficbugnavsolob-on-Traffic02_PassingBays.bc26",
+        "Bytes":  21363
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavsolob/traffic-trafficbugnavsolob-on-Traffic03_Width3.bc26",
+        "Bytes":  21345
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficbugnavsolob/traffic-trafficbugnavsolob-on-Traffic04_Width5.bc26",
+        "Bytes":  21332
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaopposed2/traffic-trafficlrtaopposed2-on-Traffic01_SingleLane.bc26",
+        "Bytes":  23898
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaopposed2/traffic-trafficlrtaopposed2-on-Traffic02_PassingBays.bc26",
+        "Bytes":  23907
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaopposed2/traffic-trafficlrtaopposed2-on-Traffic03_Width3.bc26",
+        "Bytes":  23722
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaopposed2/traffic-trafficlrtaopposed2-on-Traffic04_Width5.bc26",
+        "Bytes":  23715
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaopposed8/traffic-trafficlrtaopposed8-on-Traffic01_SingleLane.bc26",
+        "Bytes":  40877
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaopposed8/traffic-trafficlrtaopposed8-on-Traffic02_PassingBays.bc26",
+        "Bytes":  40446
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaopposed8/traffic-trafficlrtaopposed8-on-Traffic03_Width3.bc26",
+        "Bytes":  40071
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaopposed8/traffic-trafficlrtaopposed8-on-Traffic04_Width5.bc26",
+        "Bytes":  40062
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaplatoon8/traffic-trafficlrtaplatoon8-on-Traffic01_SingleLane.bc26",
+        "Bytes":  40817
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaplatoon8/traffic-trafficlrtaplatoon8-on-Traffic02_PassingBays.bc26",
+        "Bytes":  40796
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaplatoon8/traffic-trafficlrtaplatoon8-on-Traffic03_Width3.bc26",
+        "Bytes":  40711
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtaplatoon8/traffic-trafficlrtaplatoon8-on-Traffic04_Width5.bc26",
+        "Bytes":  40771
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtasolo/traffic-trafficlrtasolo-on-Traffic01_SingleLane.bc26",
+        "Bytes":  20980
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtasolo/traffic-trafficlrtasolo-on-Traffic02_PassingBays.bc26",
+        "Bytes":  20984
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtasolo/traffic-trafficlrtasolo-on-Traffic03_Width3.bc26",
+        "Bytes":  20785
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtasolo/traffic-trafficlrtasolo-on-Traffic04_Width5.bc26",
+        "Bytes":  20784
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtasolob/traffic-trafficlrtasolob-on-Traffic01_SingleLane.bc26",
+        "Bytes":  21315
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtasolob/traffic-trafficlrtasolob-on-Traffic02_PassingBays.bc26",
+        "Bytes":  21322
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtasolob/traffic-trafficlrtasolob-on-Traffic03_Width3.bc26",
+        "Bytes":  21294
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficlrtasolob/traffic-trafficlrtasolob-on-Traffic04_Width5.bc26",
+        "Bytes":  21304
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaopposed2/traffic-trafficrtaaopposed2-on-Traffic01_SingleLane.bc26",
+        "Bytes":  23770
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaopposed2/traffic-trafficrtaaopposed2-on-Traffic02_PassingBays.bc26",
+        "Bytes":  23795
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaopposed2/traffic-trafficrtaaopposed2-on-Traffic03_Width3.bc26",
+        "Bytes":  23719
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaopposed2/traffic-trafficrtaaopposed2-on-Traffic04_Width5.bc26",
+        "Bytes":  23716
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaopposed8/traffic-trafficrtaaopposed8-on-Traffic01_SingleLane.bc26",
+        "Bytes":  41390
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaopposed8/traffic-trafficrtaaopposed8-on-Traffic02_PassingBays.bc26",
+        "Bytes":  40540
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaopposed8/traffic-trafficrtaaopposed8-on-Traffic03_Width3.bc26",
+        "Bytes":  39890
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaopposed8/traffic-trafficrtaaopposed8-on-Traffic04_Width5.bc26",
+        "Bytes":  39860
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaplatoon8/traffic-trafficrtaaplatoon8-on-Traffic01_SingleLane.bc26",
+        "Bytes":  40739
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaplatoon8/traffic-trafficrtaaplatoon8-on-Traffic02_PassingBays.bc26",
+        "Bytes":  40683
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaplatoon8/traffic-trafficrtaaplatoon8-on-Traffic03_Width3.bc26",
+        "Bytes":  40847
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaaplatoon8/traffic-trafficrtaaplatoon8-on-Traffic04_Width5.bc26",
+        "Bytes":  40692
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaasolo/traffic-trafficrtaasolo-on-Traffic01_SingleLane.bc26",
+        "Bytes":  20808
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaasolo/traffic-trafficrtaasolo-on-Traffic02_PassingBays.bc26",
+        "Bytes":  20816
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaasolo/traffic-trafficrtaasolo-on-Traffic03_Width3.bc26",
+        "Bytes":  20791
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaasolo/traffic-trafficrtaasolo-on-Traffic04_Width5.bc26",
+        "Bytes":  20786
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaasolob/traffic-trafficrtaasolob-on-Traffic01_SingleLane.bc26",
+        "Bytes":  21311
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaasolob/traffic-trafficrtaasolob-on-Traffic02_PassingBays.bc26",
+        "Bytes":  21321
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaasolob/traffic-trafficrtaasolob-on-Traffic03_Width3.bc26",
+        "Bytes":  21293
+    },
+    {
+        "ReplayPath":  "matches/30-traffic/trafficrtaasolob/traffic-trafficrtaasolob-on-Traffic04_Width5.bc26",
+        "Bytes":  21305
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite01_Staggered.bc26",
+        "Bytes":  92088
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite02_Rooms.bc26",
+        "Bytes":  91071
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite03_Rings.bc26",
+        "Bytes":  93134
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite04_Combs.bc26",
+        "Bytes":  90813
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite05_Spirals.bc26",
+        "Bytes":  91300
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite06_Staggered.bc26",
+        "Bytes":  94282
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite07_Rooms.bc26",
+        "Bytes":  91707
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite08_Rings.bc26",
+        "Bytes":  88991
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite09_Combs.bc26",
+        "Bytes":  89829
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite10_Spirals.bc26",
+        "Bytes":  90533
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite11_Staggered.bc26",
+        "Bytes":  93232
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite12_Rooms.bc26",
+        "Bytes":  85509
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite13_Rings.bc26",
+        "Bytes":  94042
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite14_Combs.bc26",
+        "Bytes":  91395
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite15_Spirals.bc26",
+        "Bytes":  90338
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite16_Staggered.bc26",
+        "Bytes":  92956
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite17_Rooms.bc26",
+        "Bytes":  80373
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite18_Rings.bc26",
+        "Bytes":  91980
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite19_Combs.bc26",
+        "Bytes":  92391
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite20_Spirals.bc26",
+        "Bytes":  91233
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite21_Staggered.bc26",
+        "Bytes":  93582
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite22_Rooms.bc26",
+        "Bytes":  80116
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite23_Rings.bc26",
+        "Bytes":  94252
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite24_Combs.bc26",
+        "Bytes":  92480
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite25_Spirals.bc26",
+        "Bytes":  91018
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite26_Staggered.bc26",
+        "Bytes":  92262
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite27_Rooms.bc26",
+        "Bytes":  92471
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite28_Rings.bc26",
+        "Bytes":  93049
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite29_Combs.bc26",
+        "Bytes":  92077
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite30_Spirals.bc26",
+        "Bytes":  91422
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite31_Staggered.bc26",
+        "Bytes":  92284
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite32_Rooms.bc26",
+        "Bytes":  86151
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite33_Rings.bc26",
+        "Bytes":  93120
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite34_Combs.bc26",
+        "Bytes":  91898
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite35_Spirals.bc26",
+        "Bytes":  90556
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite36_Staggered.bc26",
+        "Bytes":  93469
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite37_Rooms.bc26",
+        "Bytes":  83797
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite38_Rings.bc26",
+        "Bytes":  94568
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite39_Combs.bc26",
+        "Bytes":  92023
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/classicbug2/suite-classicbug2-PathSuite40_Spirals.bc26",
+        "Bytes":  90948
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite01_Staggered.bc26",
+        "Bytes":  111868
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite02_Rooms.bc26",
+        "Bytes":  114387
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite03_Rings.bc26",
+        "Bytes":  111810
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite04_Combs.bc26",
+        "Bytes":  110515
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite05_Spirals.bc26",
+        "Bytes":  111157
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite06_Staggered.bc26",
+        "Bytes":  113731
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite07_Rooms.bc26",
+        "Bytes":  113775
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite08_Rings.bc26",
+        "Bytes":  113090
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite09_Combs.bc26",
+        "Bytes":  110118
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite10_Spirals.bc26",
+        "Bytes":  110180
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite11_Staggered.bc26",
+        "Bytes":  112276
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite12_Rooms.bc26",
+        "Bytes":  114260
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite13_Rings.bc26",
+        "Bytes":  112375
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite14_Combs.bc26",
+        "Bytes":  111120
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite15_Spirals.bc26",
+        "Bytes":  109696
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite16_Staggered.bc26",
+        "Bytes":  112145
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite17_Rooms.bc26",
+        "Bytes":  114192
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite18_Rings.bc26",
+        "Bytes":  113382
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite19_Combs.bc26",
+        "Bytes":  112333
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite20_Spirals.bc26",
+        "Bytes":  110767
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite21_Staggered.bc26",
+        "Bytes":  112671
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite22_Rooms.bc26",
+        "Bytes":  110180
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite23_Rings.bc26",
+        "Bytes":  112921
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite24_Combs.bc26",
+        "Bytes":  112051
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite25_Spirals.bc26",
+        "Bytes":  110415
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite26_Staggered.bc26",
+        "Bytes":  111937
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite27_Rooms.bc26",
+        "Bytes":  113983
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite28_Rings.bc26",
+        "Bytes":  111577
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite29_Combs.bc26",
+        "Bytes":  112148
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite30_Spirals.bc26",
+        "Bytes":  110779
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite31_Staggered.bc26",
+        "Bytes":  112152
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite32_Rooms.bc26",
+        "Bytes":  111933
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite33_Rings.bc26",
+        "Bytes":  113244
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite34_Combs.bc26",
+        "Bytes":  112330
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite35_Spirals.bc26",
+        "Bytes":  110400
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite36_Staggered.bc26",
+        "Bytes":  112637
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite37_Rooms.bc26",
+        "Bytes":  113515
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite38_Rings.bc26",
+        "Bytes":  113123
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite39_Combs.bc26",
+        "Bytes":  111759
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/pathplanner/suite-pathplanner-PathSuite40_Spirals.bc26",
+        "Bytes":  110002
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite01_Staggered.bc26",
+        "Bytes":  99621
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite02_Rooms.bc26",
+        "Bytes":  100926
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite03_Rings.bc26",
+        "Bytes":  87773
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite04_Combs.bc26",
+        "Bytes":  100639
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite05_Spirals.bc26",
+        "Bytes":  88144
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite06_Staggered.bc26",
+        "Bytes":  94937
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite07_Rooms.bc26",
+        "Bytes":  84446
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite08_Rings.bc26",
+        "Bytes":  94949
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite09_Combs.bc26",
+        "Bytes":  100129
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite10_Spirals.bc26",
+        "Bytes":  99340
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite11_Staggered.bc26",
+        "Bytes":  88731
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite12_Rooms.bc26",
+        "Bytes":  100537
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite13_Rings.bc26",
+        "Bytes":  99917
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite14_Combs.bc26",
+        "Bytes":  98223
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite15_Spirals.bc26",
+        "Bytes":  99590
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite16_Staggered.bc26",
+        "Bytes":  87865
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite17_Rooms.bc26",
+        "Bytes":  101041
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite18_Rings.bc26",
+        "Bytes":  96862
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite19_Combs.bc26",
+        "Bytes":  102732
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite20_Spirals.bc26",
+        "Bytes":  100746
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite21_Staggered.bc26",
+        "Bytes":  78460
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite22_Rooms.bc26",
+        "Bytes":  91433
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite23_Rings.bc26",
+        "Bytes":  98451
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite24_Combs.bc26",
+        "Bytes":  102748
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite25_Spirals.bc26",
+        "Bytes":  94683
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite26_Staggered.bc26",
+        "Bytes":  94324
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite27_Rooms.bc26",
+        "Bytes":  100513
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite28_Rings.bc26",
+        "Bytes":  89443
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite29_Combs.bc26",
+        "Bytes":  102383
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite30_Spirals.bc26",
+        "Bytes":  88224
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite31_Staggered.bc26",
+        "Bytes":  94929
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite32_Rooms.bc26",
+        "Bytes":  100634
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite33_Rings.bc26",
+        "Bytes":  86128
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite34_Combs.bc26",
+        "Bytes":  101633
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite35_Spirals.bc26",
+        "Bytes":  100049
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite36_Staggered.bc26",
+        "Bytes":  91743
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite37_Rooms.bc26",
+        "Bytes":  97560
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite38_Rings.bc26",
+        "Bytes":  98390
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite39_Combs.bc26",
+        "Bytes":  101391
+    },
+    {
+        "ReplayPath":  "matches/40-path-suite/rtaa/suite-rtaa-PathSuite40_Spirals.bc26",
+        "Bytes":  100226
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-BugNavAdversarial.bc26",
+        "Bytes":  103001
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-BugNavSingleAgentTrap.bc26",
+        "Bytes":  93214
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-BugNavTest.bc26",
+        "Bytes":  99126
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite01_Staggered.bc26",
+        "Bytes":  104103
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite02_Rooms.bc26",
+        "Bytes":  106866
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite03_Rings.bc26",
+        "Bytes":  92021
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite04_Combs.bc26",
+        "Bytes":  101199
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite05_Spirals.bc26",
+        "Bytes":  89350
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite06_Staggered.bc26",
+        "Bytes":  97893
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite07_Rooms.bc26",
+        "Bytes":  91764
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite08_Rings.bc26",
+        "Bytes":  98982
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite09_Combs.bc26",
+        "Bytes":  100433
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite10_Spirals.bc26",
+        "Bytes":  101218
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite11_Staggered.bc26",
+        "Bytes":  90730
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite12_Rooms.bc26",
+        "Bytes":  106559
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite13_Rings.bc26",
+        "Bytes":  106342
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite14_Combs.bc26",
+        "Bytes":  100261
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite15_Spirals.bc26",
+        "Bytes":  96280
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite16_Staggered.bc26",
+        "Bytes":  90622
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite17_Rooms.bc26",
+        "Bytes":  106968
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite18_Rings.bc26",
+        "Bytes":  101572
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite19_Combs.bc26",
+        "Bytes":  104136
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite20_Spirals.bc26",
+        "Bytes":  103176
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite21_Staggered.bc26",
+        "Bytes":  78453
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite22_Rooms.bc26",
+        "Bytes":  102878
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite23_Rings.bc26",
+        "Bytes":  103020
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite24_Combs.bc26",
+        "Bytes":  104464
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite25_Spirals.bc26",
+        "Bytes":  93033
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite26_Staggered.bc26",
+        "Bytes":  95445
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite27_Rooms.bc26",
+        "Bytes":  106739
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite28_Rings.bc26",
+        "Bytes":  92504
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite29_Combs.bc26",
+        "Bytes":  103505
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite30_Spirals.bc26",
+        "Bytes":  89427
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite31_Staggered.bc26",
+        "Bytes":  103422
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite32_Rooms.bc26",
+        "Bytes":  105716
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite33_Rings.bc26",
+        "Bytes":  87697
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite34_Combs.bc26",
+        "Bytes":  102675
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite35_Spirals.bc26",
+        "Bytes":  102218
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite36_Staggered.bc26",
+        "Bytes":  99563
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite37_Rooms.bc26",
+        "Bytes":  102251
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite38_Rings.bc26",
+        "Bytes":  102837
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite39_Combs.bc26",
+        "Bytes":  103372
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrta/lrta-vs-lrta-on-PathSuite40_Spirals.bc26",
+        "Bytes":  101851
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-BugNavAdversarial.bc26",
+        "Bytes":  98217
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-BugNavSingleAgentTrap.bc26",
+        "Bytes":  92633
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-BugNavTest.bc26",
+        "Bytes":  96050
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite01_Staggered.bc26",
+        "Bytes":  95662
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite02_Rooms.bc26",
+        "Bytes":  98189
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite03_Rings.bc26",
+        "Bytes":  97254
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite04_Combs.bc26",
+        "Bytes":  104086
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102310
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite06_Staggered.bc26",
+        "Bytes":  95189
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite07_Rooms.bc26",
+        "Bytes":  97914
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite08_Rings.bc26",
+        "Bytes":  95641
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite09_Combs.bc26",
+        "Bytes":  108838
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite10_Spirals.bc26",
+        "Bytes":  100781
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite11_Staggered.bc26",
+        "Bytes":  99430
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite12_Rooms.bc26",
+        "Bytes":  97021
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite13_Rings.bc26",
+        "Bytes":  98408
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite14_Combs.bc26",
+        "Bytes":  100658
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite15_Spirals.bc26",
+        "Bytes":  102765
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite16_Staggered.bc26",
+        "Bytes":  100388
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite17_Rooms.bc26",
+        "Bytes":  101185
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite18_Rings.bc26",
+        "Bytes":  94093
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite19_Combs.bc26",
+        "Bytes":  97852
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite20_Spirals.bc26",
+        "Bytes":  105278
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite21_Staggered.bc26",
+        "Bytes":  95946
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite22_Rooms.bc26",
+        "Bytes":  97512
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite23_Rings.bc26",
+        "Bytes":  96885
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite24_Combs.bc26",
+        "Bytes":  96267
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite25_Spirals.bc26",
+        "Bytes":  100594
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite26_Staggered.bc26",
+        "Bytes":  103007
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite27_Rooms.bc26",
+        "Bytes":  97990
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite28_Rings.bc26",
+        "Bytes":  96478
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite29_Combs.bc26",
+        "Bytes":  95810
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite30_Spirals.bc26",
+        "Bytes":  104086
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite31_Staggered.bc26",
+        "Bytes":  103858
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite32_Rooms.bc26",
+        "Bytes":  93945
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite33_Rings.bc26",
+        "Bytes":  96894
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite34_Combs.bc26",
+        "Bytes":  98046
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite35_Spirals.bc26",
+        "Bytes":  104601
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite36_Staggered.bc26",
+        "Bytes":  94484
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite37_Rooms.bc26",
+        "Bytes":  100154
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite38_Rings.bc26",
+        "Bytes":  94130
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite39_Combs.bc26",
+        "Bytes":  96447
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/baseline/lrtabench/lrtabench-vs-lrtabench-on-PathSuite40_Spirals.bc26",
+        "Bytes":  101710
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e1/lrta-bench-e1-on-PathSuite04_Combs.bc26",
+        "Bytes":  103265
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e1/lrta-bench-e1-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102291
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e16/lrta-bench-e16-on-PathSuite04_Combs.bc26",
+        "Bytes":  104085
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e16/lrta-bench-e16-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102309
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e32/lrta-bench-e32-on-PathSuite04_Combs.bc26",
+        "Bytes":  104085
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e32/lrta-bench-e32-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102309
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e4/lrta-bench-e4-on-PathSuite04_Combs.bc26",
+        "Bytes":  106049
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e4/lrta-bench-e4-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102969
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e8/lrta-bench-e8-on-PathSuite04_Combs.bc26",
+        "Bytes":  104093
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-bench-e8/lrta-bench-e8-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102314
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-BugNavAdversarial.bc26",
+        "Bytes":  103033
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-BugNavSingleAgentTrap.bc26",
+        "Bytes":  93944
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-BugNavTest.bc26",
+        "Bytes":  99256
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite01_Staggered.bc26",
+        "Bytes":  104643
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite02_Rooms.bc26",
+        "Bytes":  106584
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite03_Rings.bc26",
+        "Bytes":  90759
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite04_Combs.bc26",
+        "Bytes":  101498
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite05_Spirals.bc26",
+        "Bytes":  89239
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite06_Staggered.bc26",
+        "Bytes":  97751
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite07_Rooms.bc26",
+        "Bytes":  91737
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite08_Rings.bc26",
+        "Bytes":  98833
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite09_Combs.bc26",
+        "Bytes":  100871
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite10_Spirals.bc26",
+        "Bytes":  101525
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite11_Staggered.bc26",
+        "Bytes":  92165
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite12_Rooms.bc26",
+        "Bytes":  106364
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite13_Rings.bc26",
+        "Bytes":  106329
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite14_Combs.bc26",
+        "Bytes":  100658
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite15_Spirals.bc26",
+        "Bytes":  93607
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite16_Staggered.bc26",
+        "Bytes":  91079
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite17_Rooms.bc26",
+        "Bytes":  106716
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite18_Rings.bc26",
+        "Bytes":  101735
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite19_Combs.bc26",
+        "Bytes":  103965
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite20_Spirals.bc26",
+        "Bytes":  102957
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite21_Staggered.bc26",
+        "Bytes":  78661
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite22_Rooms.bc26",
+        "Bytes":  102742
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite23_Rings.bc26",
+        "Bytes":  102638
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite24_Combs.bc26",
+        "Bytes":  104786
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite25_Spirals.bc26",
+        "Bytes":  91905
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite26_Staggered.bc26",
+        "Bytes":  95170
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite27_Rooms.bc26",
+        "Bytes":  106571
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite28_Rings.bc26",
+        "Bytes":  92954
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite29_Combs.bc26",
+        "Bytes":  104543
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite30_Spirals.bc26",
+        "Bytes":  89697
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite31_Staggered.bc26",
+        "Bytes":  104151
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite32_Rooms.bc26",
+        "Bytes":  105603
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite33_Rings.bc26",
+        "Bytes":  94945
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite34_Combs.bc26",
+        "Bytes":  103227
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite35_Spirals.bc26",
+        "Bytes":  102643
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite36_Staggered.bc26",
+        "Bytes":  99404
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite37_Rooms.bc26",
+        "Bytes":  102176
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite38_Rings.bc26",
+        "Bytes":  102673
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite39_Combs.bc26",
+        "Bytes":  104061
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrta/lrta-intrinsics-lrta-on-PathSuite40_Spirals.bc26",
+        "Bytes":  102096
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-BugNavAdversarial.bc26",
+        "Bytes":  97529
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-BugNavSingleAgentTrap.bc26",
+        "Bytes":  92763
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-BugNavTest.bc26",
+        "Bytes":  96398
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite01_Staggered.bc26",
+        "Bytes":  95675
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite02_Rooms.bc26",
+        "Bytes":  98541
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite03_Rings.bc26",
+        "Bytes":  97155
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite04_Combs.bc26",
+        "Bytes":  101403
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102824
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite06_Staggered.bc26",
+        "Bytes":  95449
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite07_Rooms.bc26",
+        "Bytes":  98071
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite08_Rings.bc26",
+        "Bytes":  95956
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite09_Combs.bc26",
+        "Bytes":  109000
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite10_Spirals.bc26",
+        "Bytes":  101704
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite11_Staggered.bc26",
+        "Bytes":  99221
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite12_Rooms.bc26",
+        "Bytes":  97031
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite13_Rings.bc26",
+        "Bytes":  98490
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite14_Combs.bc26",
+        "Bytes":  100103
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite15_Spirals.bc26",
+        "Bytes":  101998
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite16_Staggered.bc26",
+        "Bytes":  100098
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite17_Rooms.bc26",
+        "Bytes":  101050
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite18_Rings.bc26",
+        "Bytes":  94117
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite19_Combs.bc26",
+        "Bytes":  96882
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite20_Spirals.bc26",
+        "Bytes":  102668
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite21_Staggered.bc26",
+        "Bytes":  95949
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite22_Rooms.bc26",
+        "Bytes":  97567
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite23_Rings.bc26",
+        "Bytes":  96957
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite24_Combs.bc26",
+        "Bytes":  96497
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite25_Spirals.bc26",
+        "Bytes":  100489
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite26_Staggered.bc26",
+        "Bytes":  104195
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite27_Rooms.bc26",
+        "Bytes":  97916
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite28_Rings.bc26",
+        "Bytes":  96662
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite29_Combs.bc26",
+        "Bytes":  95684
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite30_Spirals.bc26",
+        "Bytes":  100649
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite31_Staggered.bc26",
+        "Bytes":  103857
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite32_Rooms.bc26",
+        "Bytes":  94231
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite33_Rings.bc26",
+        "Bytes":  97176
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite34_Combs.bc26",
+        "Bytes":  97832
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite35_Spirals.bc26",
+        "Bytes":  102404
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite36_Staggered.bc26",
+        "Bytes":  94790
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite37_Rooms.bc26",
+        "Bytes":  99978
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite38_Rings.bc26",
+        "Bytes":  94529
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite39_Combs.bc26",
+        "Bytes":  96013
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-intrinsics/lrtabench/lrta-intrinsics-lrtabench-on-PathSuite40_Spirals.bc26",
+        "Bytes":  100949
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-BugNavAdversarial.bc26",
+        "Bytes":  102691
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-BugNavSingleAgentTrap.bc26",
+        "Bytes":  93718
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-BugNavTest.bc26",
+        "Bytes":  99108
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite01_Staggered.bc26",
+        "Bytes":  104404
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite02_Rooms.bc26",
+        "Bytes":  106697
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite03_Rings.bc26",
+        "Bytes":  90474
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite04_Combs.bc26",
+        "Bytes":  101692
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite05_Spirals.bc26",
+        "Bytes":  89090
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite06_Staggered.bc26",
+        "Bytes":  97883
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite07_Rooms.bc26",
+        "Bytes":  91818
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite08_Rings.bc26",
+        "Bytes":  99162
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite09_Combs.bc26",
+        "Bytes":  100343
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite10_Spirals.bc26",
+        "Bytes":  101453
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite11_Staggered.bc26",
+        "Bytes":  91950
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite12_Rooms.bc26",
+        "Bytes":  106559
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite13_Rings.bc26",
+        "Bytes":  106328
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite14_Combs.bc26",
+        "Bytes":  100522
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite15_Spirals.bc26",
+        "Bytes":  94622
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite16_Staggered.bc26",
+        "Bytes":  90919
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite17_Rooms.bc26",
+        "Bytes":  106873
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite18_Rings.bc26",
+        "Bytes":  101922
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite19_Combs.bc26",
+        "Bytes":  104272
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite20_Spirals.bc26",
+        "Bytes":  103015
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite21_Staggered.bc26",
+        "Bytes":  78198
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite22_Rooms.bc26",
+        "Bytes":  94543
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite23_Rings.bc26",
+        "Bytes":  102760
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite24_Combs.bc26",
+        "Bytes":  104555
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite25_Spirals.bc26",
+        "Bytes":  92816
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite26_Staggered.bc26",
+        "Bytes":  95176
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite27_Rooms.bc26",
+        "Bytes":  106584
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite28_Rings.bc26",
+        "Bytes":  92613
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite29_Combs.bc26",
+        "Bytes":  104454
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite30_Spirals.bc26",
+        "Bytes":  89301
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite31_Staggered.bc26",
+        "Bytes":  96415
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite32_Rooms.bc26",
+        "Bytes":  105697
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite33_Rings.bc26",
+        "Bytes":  87463
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite34_Combs.bc26",
+        "Bytes":  103097
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite35_Spirals.bc26",
+        "Bytes":  102215
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite36_Staggered.bc26",
+        "Bytes":  99376
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite37_Rooms.bc26",
+        "Bytes":  102293
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite38_Rings.bc26",
+        "Bytes":  102918
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite39_Combs.bc26",
+        "Bytes":  103491
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrta/lrta-optimized-lrta-on-PathSuite40_Spirals.bc26",
+        "Bytes":  101847
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-BugNavAdversarial.bc26",
+        "Bytes":  98117
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-BugNavSingleAgentTrap.bc26",
+        "Bytes":  92719
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-BugNavTest.bc26",
+        "Bytes":  96362
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite01_Staggered.bc26",
+        "Bytes":  95666
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite02_Rooms.bc26",
+        "Bytes":  98559
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite03_Rings.bc26",
+        "Bytes":  97402
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite04_Combs.bc26",
+        "Bytes":  103757
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite05_Spirals.bc26",
+        "Bytes":  103687
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite06_Staggered.bc26",
+        "Bytes":  95570
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite07_Rooms.bc26",
+        "Bytes":  98366
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite08_Rings.bc26",
+        "Bytes":  95717
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite09_Combs.bc26",
+        "Bytes":  108748
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite10_Spirals.bc26",
+        "Bytes":  100252
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite11_Staggered.bc26",
+        "Bytes":  99662
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite12_Rooms.bc26",
+        "Bytes":  97291
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite13_Rings.bc26",
+        "Bytes":  98680
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite14_Combs.bc26",
+        "Bytes":  100426
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite15_Spirals.bc26",
+        "Bytes":  103120
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite16_Staggered.bc26",
+        "Bytes":  100480
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite17_Rooms.bc26",
+        "Bytes":  101712
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite18_Rings.bc26",
+        "Bytes":  94204
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite19_Combs.bc26",
+        "Bytes":  98352
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite20_Spirals.bc26",
+        "Bytes":  104203
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite21_Staggered.bc26",
+        "Bytes":  96251
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite22_Rooms.bc26",
+        "Bytes":  97792
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite23_Rings.bc26",
+        "Bytes":  97170
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite24_Combs.bc26",
+        "Bytes":  96017
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite25_Spirals.bc26",
+        "Bytes":  100218
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite26_Staggered.bc26",
+        "Bytes":  103330
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite27_Rooms.bc26",
+        "Bytes":  98414
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite28_Rings.bc26",
+        "Bytes":  96423
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite29_Combs.bc26",
+        "Bytes":  95785
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite30_Spirals.bc26",
+        "Bytes":  103314
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite31_Staggered.bc26",
+        "Bytes":  104260
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite32_Rooms.bc26",
+        "Bytes":  94101
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite33_Rings.bc26",
+        "Bytes":  97180
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite34_Combs.bc26",
+        "Bytes":  98151
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite35_Spirals.bc26",
+        "Bytes":  102248
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite36_Staggered.bc26",
+        "Bytes":  94700
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite37_Rooms.bc26",
+        "Bytes":  100488
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite38_Rings.bc26",
+        "Bytes":  94438
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite39_Combs.bc26",
+        "Bytes":  95874
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-optimized/lrtabench/lrta-optimized-lrtabench-on-PathSuite40_Spirals.bc26",
+        "Bytes":  101205
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-pass1-e32/lrta-opt-pass1-e32-on-PathSuite04_Combs.bc26",
+        "Bytes":  103258
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-pass1-e32/lrta-opt-pass1-e32-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102613
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-pass1-e4/lrta-opt-pass1-e4-on-PathSuite04_Combs.bc26",
+        "Bytes":  105919
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-pass1-e4/lrta-opt-pass1-e4-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102873
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-pass2-e32/lrta-opt-pass2-e32-on-PathSuite04_Combs.bc26",
+        "Bytes":  103026
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-pass2-e32/lrta-opt-pass2-e32-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102778
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-pass2-e4/lrta-opt-pass2-e4-on-PathSuite04_Combs.bc26",
+        "Bytes":  105834
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-pass2-e4/lrta-opt-pass2-e4-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102811
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-tuned-e32/lrta-opt-tuned-e32-on-PathSuite04_Combs.bc26",
+        "Bytes":  103757
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-opt-tuned-e32/lrta-opt-tuned-e32-on-PathSuite05_Spirals.bc26",
+        "Bytes":  103688
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-heuristics-e32/lrta-string-heuristics-e32-on-PathSuite04_Combs.bc26",
+        "Bytes":  101403
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-heuristics-e32/lrta-string-heuristics-e32-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102824
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-heuristics-e4/lrta-string-heuristics-e4-on-PathSuite04_Combs.bc26",
+        "Bytes":  105821
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-heuristics-e4/lrta-string-heuristics-e4-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102790
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-learning-e32/lrta-string-learning-e32-on-PathSuite04_Combs.bc26",
+        "Bytes":  102219
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-learning-e32/lrta-string-learning-e32-on-PathSuite05_Spirals.bc26",
+        "Bytes":  103407
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-learning-e4/lrta-string-learning-e4-on-PathSuite04_Combs.bc26",
+        "Bytes":  105834
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-learning-e4/lrta-string-learning-e4-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102827
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-map-e32/lrta-string-map-e32-on-PathSuite04_Combs.bc26",
+        "Bytes":  104046
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-map-e32/lrta-string-map-e32-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102810
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-map-e4/lrta-string-map-e4-on-PathSuite04_Combs.bc26",
+        "Bytes":  105784
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-map-e4/lrta-string-map-e4-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102790
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-open-e32/lrta-string-open-e32-on-PathSuite04_Combs.bc26",
+        "Bytes":  102100
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-open-e32/lrta-string-open-e32-on-PathSuite05_Spirals.bc26",
+        "Bytes":  103382
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-open-e4/lrta-string-open-e4-on-PathSuite04_Combs.bc26",
+        "Bytes":  105817
+    },
+    {
+        "ReplayPath":  "matches/50-lrta-development/lrta-string-open-e4/lrta-string-open-e4-on-PathSuite05_Spirals.bc26",
+        "Bytes":  102803
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite04_Combs.bc26",
+        "Bytes":  88543
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite05_Spirals.bc26",
+        "Bytes":  85365
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite09_Combs.bc26",
+        "Bytes":  91005
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite10_Spirals.bc26",
+        "Bytes":  84932
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite14_Combs.bc26",
+        "Bytes":  83365
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite15_Spirals.bc26",
+        "Bytes":  85438
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite19_Combs.bc26",
+        "Bytes":  80760
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite20_Spirals.bc26",
+        "Bytes":  87330
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite24_Combs.bc26",
+        "Bytes":  79078
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite25_Spirals.bc26",
+        "Bytes":  84034
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite29_Combs.bc26",
+        "Bytes":  79597
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite30_Spirals.bc26",
+        "Bytes":  85186
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite34_Combs.bc26",
+        "Bytes":  80732
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite35_Spirals.bc26",
+        "Bytes":  87207
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite39_Combs.bc26",
+        "Bytes":  78946
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e10/rtaa-bench-e10-on-PathSuite40_Spirals.bc26",
+        "Bytes":  85868
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite04_Combs.bc26",
+        "Bytes":  88216
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite05_Spirals.bc26",
+        "Bytes":  85486
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite09_Combs.bc26",
+        "Bytes":  89901
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite10_Spirals.bc26",
+        "Bytes":  84492
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite14_Combs.bc26",
+        "Bytes":  83525
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite15_Spirals.bc26",
+        "Bytes":  84659
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite19_Combs.bc26",
+        "Bytes":  80287
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite20_Spirals.bc26",
+        "Bytes":  87175
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite24_Combs.bc26",
+        "Bytes":  79670
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite25_Spirals.bc26",
+        "Bytes":  84528
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite29_Combs.bc26",
+        "Bytes":  79018
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite30_Spirals.bc26",
+        "Bytes":  86435
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite34_Combs.bc26",
+        "Bytes":  80841
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite35_Spirals.bc26",
+        "Bytes":  87003
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite39_Combs.bc26",
+        "Bytes":  78807
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e12/rtaa-bench-e12-on-PathSuite40_Spirals.bc26",
+        "Bytes":  84847
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite04_Combs.bc26",
+        "Bytes":  85762
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite05_Spirals.bc26",
+        "Bytes":  85077
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite09_Combs.bc26",
+        "Bytes":  89263
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite10_Spirals.bc26",
+        "Bytes":  82560
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite14_Combs.bc26",
+        "Bytes":  82791
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite15_Spirals.bc26",
+        "Bytes":  84611
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite19_Combs.bc26",
+        "Bytes":  80243
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite20_Spirals.bc26",
+        "Bytes":  85328
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite24_Combs.bc26",
+        "Bytes":  79150
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite25_Spirals.bc26",
+        "Bytes":  82963
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite29_Combs.bc26",
+        "Bytes":  79136
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite30_Spirals.bc26",
+        "Bytes":  84935
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite34_Combs.bc26",
+        "Bytes":  80382
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite35_Spirals.bc26",
+        "Bytes":  86740
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite39_Combs.bc26",
+        "Bytes":  79252
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e14/rtaa-bench-e14-on-PathSuite40_Spirals.bc26",
+        "Bytes":  84501
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite04_Combs.bc26",
+        "Bytes":  85456
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite05_Spirals.bc26",
+        "Bytes":  84958
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite09_Combs.bc26",
+        "Bytes":  90925
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite10_Spirals.bc26",
+        "Bytes":  83880
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite14_Combs.bc26",
+        "Bytes":  83453
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite15_Spirals.bc26",
+        "Bytes":  84226
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite19_Combs.bc26",
+        "Bytes":  79974
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite20_Spirals.bc26",
+        "Bytes":  85553
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite24_Combs.bc26",
+        "Bytes":  79147
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite25_Spirals.bc26",
+        "Bytes":  83377
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite29_Combs.bc26",
+        "Bytes":  79165
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite30_Spirals.bc26",
+        "Bytes":  84991
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite34_Combs.bc26",
+        "Bytes":  80579
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite35_Spirals.bc26",
+        "Bytes":  84118
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite39_Combs.bc26",
+        "Bytes":  79312
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e16/rtaa-bench-e16-on-PathSuite40_Spirals.bc26",
+        "Bytes":  84689
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite04_Combs.bc26",
+        "Bytes":  90828
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite05_Spirals.bc26",
+        "Bytes":  85805
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite09_Combs.bc26",
+        "Bytes":  95479
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite10_Spirals.bc26",
+        "Bytes":  84361
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite14_Combs.bc26",
+        "Bytes":  84301
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite15_Spirals.bc26",
+        "Bytes":  87055
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite19_Combs.bc26",
+        "Bytes":  80685
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite20_Spirals.bc26",
+        "Bytes":  88535
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite24_Combs.bc26",
+        "Bytes":  80702
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite25_Spirals.bc26",
+        "Bytes":  84798
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite29_Combs.bc26",
+        "Bytes":  79111
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite30_Spirals.bc26",
+        "Bytes":  86965
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite34_Combs.bc26",
+        "Bytes":  81185
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite35_Spirals.bc26",
+        "Bytes":  87488
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite39_Combs.bc26",
+        "Bytes":  80284
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e5/rtaa-bench-e5-on-PathSuite40_Spirals.bc26",
+        "Bytes":  84883
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite04_Combs.bc26",
+        "Bytes":  90828
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite05_Spirals.bc26",
+        "Bytes":  86362
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite09_Combs.bc26",
+        "Bytes":  92070
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite10_Spirals.bc26",
+        "Bytes":  84515
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite14_Combs.bc26",
+        "Bytes":  84806
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite15_Spirals.bc26",
+        "Bytes":  86437
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite19_Combs.bc26",
+        "Bytes":  81165
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite20_Spirals.bc26",
+        "Bytes":  86839
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite24_Combs.bc26",
+        "Bytes":  80360
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite25_Spirals.bc26",
+        "Bytes":  84383
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite29_Combs.bc26",
+        "Bytes":  79370
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite30_Spirals.bc26",
+        "Bytes":  87470
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite34_Combs.bc26",
+        "Bytes":  81750
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite35_Spirals.bc26",
+        "Bytes":  87243
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite39_Combs.bc26",
+        "Bytes":  80067
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e6/rtaa-bench-e6-on-PathSuite40_Spirals.bc26",
+        "Bytes":  85989
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite04_Combs.bc26",
+        "Bytes":  91029
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite05_Spirals.bc26",
+        "Bytes":  85643
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite09_Combs.bc26",
+        "Bytes":  91918
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite10_Spirals.bc26",
+        "Bytes":  84279
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite14_Combs.bc26",
+        "Bytes":  84717
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite15_Spirals.bc26",
+        "Bytes":  86061
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite19_Combs.bc26",
+        "Bytes":  80648
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite20_Spirals.bc26",
+        "Bytes":  88476
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite24_Combs.bc26",
+        "Bytes":  79780
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite25_Spirals.bc26",
+        "Bytes":  84583
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite29_Combs.bc26",
+        "Bytes":  79495
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite30_Spirals.bc26",
+        "Bytes":  86229
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite34_Combs.bc26",
+        "Bytes":  81392
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite35_Spirals.bc26",
+        "Bytes":  86754
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite39_Combs.bc26",
+        "Bytes":  79728
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e7/rtaa-bench-e7-on-PathSuite40_Spirals.bc26",
+        "Bytes":  85353
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite04_Combs.bc26",
+        "Bytes":  92871
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite05_Spirals.bc26",
+        "Bytes":  85762
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite09_Combs.bc26",
+        "Bytes":  91837
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite10_Spirals.bc26",
+        "Bytes":  84282
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite14_Combs.bc26",
+        "Bytes":  84026
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite15_Spirals.bc26",
+        "Bytes":  85872
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite19_Combs.bc26",
+        "Bytes":  81901
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite20_Spirals.bc26",
+        "Bytes":  88053
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite24_Combs.bc26",
+        "Bytes":  79881
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite25_Spirals.bc26",
+        "Bytes":  84524
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite29_Combs.bc26",
+        "Bytes":  79188
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite30_Spirals.bc26",
+        "Bytes":  86909
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite34_Combs.bc26",
+        "Bytes":  81769
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite35_Spirals.bc26",
+        "Bytes":  87416
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite39_Combs.bc26",
+        "Bytes":  79545
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e8/rtaa-bench-e8-on-PathSuite40_Spirals.bc26",
+        "Bytes":  85056
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite04_Combs.bc26",
+        "Bytes":  87056
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite05_Spirals.bc26",
+        "Bytes":  85761
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite09_Combs.bc26",
+        "Bytes":  90174
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite10_Spirals.bc26",
+        "Bytes":  83915
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite14_Combs.bc26",
+        "Bytes":  83940
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite15_Spirals.bc26",
+        "Bytes":  85615
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite19_Combs.bc26",
+        "Bytes":  81476
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite20_Spirals.bc26",
+        "Bytes":  87179
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite24_Combs.bc26",
+        "Bytes":  79852
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite25_Spirals.bc26",
+        "Bytes":  85560
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite29_Combs.bc26",
+        "Bytes":  79271
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite30_Spirals.bc26",
+        "Bytes":  86322
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite34_Combs.bc26",
+        "Bytes":  81545
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite35_Spirals.bc26",
+        "Bytes":  86980
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite39_Combs.bc26",
+        "Bytes":  79090
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/expansion-e9/rtaa-bench-e9-on-PathSuite40_Spirals.bc26",
+        "Bytes":  85245
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-24-BugNavAdversarial.bc26",
+        "Bytes":  98659
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-24-BugNavTest.bc26",
+        "Bytes":  94951
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-48-BugNavTest.bc26",
+        "Bytes":  94836
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-5-BugNavAdversarial.bc26",
+        "Bytes":  98198
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-5-BugNavTest.bc26",
+        "Bytes":  94922
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-6-BugNavAdversarial.bc26",
+        "Bytes":  98365
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-6-BugNavTest.bc26",
+        "Bytes":  94934
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-8-BugNavTest.bc26",
+        "Bytes":  94888
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-8-cached-BugNavTest.bc26",
+        "Bytes":  94820
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-bench-baseline-e5-on-PathSuite04_Combs.bc26",
+        "Bytes":  91012
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-bench-optimized-e5-on-PathSuite04_Combs.bc26",
+        "Bytes":  90863
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-final-BugNavAdversarial.bc26",
+        "Bytes":  98538
+    },
+    {
+        "ReplayPath":  "matches/60-rtaa-development/experiments/rtaa-final-BugNavTest.bc26",
+        "Bytes":  95035
+    },
+    {
+        "ReplayPath":  "matches/70-reference/bugnavcounterexample-vs-bugnavcounterexample-on-BugNavSingleAgentTrap.bc26",
+        "Bytes":  72098
+    },
+    {
+        "ReplayPath":  "matches/70-reference/classicbug2counterexample-vs-classicbug2counterexample-on-BugNavSingleAgentTrap.bc26",
+        "Bytes":  72352
+    },
+    {
+        "ReplayPath":  "matches/70-reference/classicbug2-vs-classicbug2-on-BugNavAdversarial.bc26",
+        "Bytes":  90539
+    },
+    {
+        "ReplayPath":  "matches/70-reference/classicbug2-vs-classicbug2-on-BugNavTest.bc26",
+        "Bytes":  92565
+    },
+    {
+        "ReplayPath":  "matches/70-reference/pathplanner-vs-pathplanner-on-BugNavAdversarial.bc26",
+        "Bytes":  110450
+    },
+    {
+        "ReplayPath":  "matches/70-reference/pathplanner-vs-pathplanner-on-BugNavTest.bc26",
+        "Bytes":  114099
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-classicbug2.bc26",
+        "Bytes":  89135
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-king-reserve.bc26",
+        "Bytes":  107515
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-map40.bc26",
+        "Bytes":  110002
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-pathplanner.bc26",
+        "Bytes":  107515
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-reserve-adjacent.bc26",
+        "Bytes":  105803
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-reserve-outside-footprint.bc26",
+        "Bytes":  107528
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-rtaa.bc26",
+        "Bytes":  95460
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-seed6147.bc26",
+        "Bytes":  111868
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-sustaining.bc26",
+        "Bytes":  94211
+    },
+    {
+        "ReplayPath":  "matches/90-other/suite-smoke-sustaining-bugnav.bc26",
+        "Bytes":  105811
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite04_Combs.bc26",
+        "Bytes":  100699
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite05_Spirals.bc26",
+        "Bytes":  88622
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite09_Combs.bc26",
+        "Bytes":  99856
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite10_Spirals.bc26",
+        "Bytes":  100245
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite14_Combs.bc26",
+        "Bytes":  99863
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite15_Spirals.bc26",
+        "Bytes":  96450
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite19_Combs.bc26",
+        "Bytes":  103617
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite20_Spirals.bc26",
+        "Bytes":  101720
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite24_Combs.bc26",
+        "Bytes":  103681
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite25_Spirals.bc26",
+        "Bytes":  92164
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite29_Combs.bc26",
+        "Bytes":  103249
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite30_Spirals.bc26",
+        "Bytes":  88867
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite34_Combs.bc26",
+        "Bytes":  101808
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite35_Spirals.bc26",
+        "Bytes":  101302
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite39_Combs.bc26",
+        "Bytes":  102248
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e10/PathSuite40_Spirals.bc26",
+        "Bytes":  101008
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite04_Combs.bc26",
+        "Bytes":  100450
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite05_Spirals.bc26",
+        "Bytes":  88613
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite09_Combs.bc26",
+        "Bytes":  99568
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite10_Spirals.bc26",
+        "Bytes":  100005
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite14_Combs.bc26",
+        "Bytes":  99605
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite15_Spirals.bc26",
+        "Bytes":  97374
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite19_Combs.bc26",
+        "Bytes":  103580
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite20_Spirals.bc26",
+        "Bytes":  101564
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite24_Combs.bc26",
+        "Bytes":  103591
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite25_Spirals.bc26",
+        "Bytes":  92867
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite29_Combs.bc26",
+        "Bytes":  103171
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite30_Spirals.bc26",
+        "Bytes":  88777
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite34_Combs.bc26",
+        "Bytes":  101786
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite35_Spirals.bc26",
+        "Bytes":  100940
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite39_Combs.bc26",
+        "Bytes":  101938
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e12/PathSuite40_Spirals.bc26",
+        "Bytes":  100789
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite04_Combs.bc26",
+        "Bytes":  100632
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite05_Spirals.bc26",
+        "Bytes":  88110
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite09_Combs.bc26",
+        "Bytes":  100065
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite10_Spirals.bc26",
+        "Bytes":  99776
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite14_Combs.bc26",
+        "Bytes":  98439
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite15_Spirals.bc26",
+        "Bytes":  99283
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite19_Combs.bc26",
+        "Bytes":  103133
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite20_Spirals.bc26",
+        "Bytes":  100925
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite24_Combs.bc26",
+        "Bytes":  103328
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite25_Spirals.bc26",
+        "Bytes":  92468
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite29_Combs.bc26",
+        "Bytes":  102639
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite30_Spirals.bc26",
+        "Bytes":  88706
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite34_Combs.bc26",
+        "Bytes":  102440
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite35_Spirals.bc26",
+        "Bytes":  100387
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite39_Combs.bc26",
+        "Bytes":  101873
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e6/PathSuite40_Spirals.bc26",
+        "Bytes":  100812
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite04_Combs.bc26",
+        "Bytes":  101384
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite05_Spirals.bc26",
+        "Bytes":  88411
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite09_Combs.bc26",
+        "Bytes":  100497
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite10_Spirals.bc26",
+        "Bytes":  99954
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite14_Combs.bc26",
+        "Bytes":  99311
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite15_Spirals.bc26",
+        "Bytes":  98059
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite19_Combs.bc26",
+        "Bytes":  103537
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite20_Spirals.bc26",
+        "Bytes":  101649
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite24_Combs.bc26",
+        "Bytes":  103715
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite25_Spirals.bc26",
+        "Bytes":  93176
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite29_Combs.bc26",
+        "Bytes":  103188
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite30_Spirals.bc26",
+        "Bytes":  88812
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite34_Combs.bc26",
+        "Bytes":  102522
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite35_Spirals.bc26",
+        "Bytes":  101053
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite39_Combs.bc26",
+        "Bytes":  102736
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e7/PathSuite40_Spirals.bc26",
+        "Bytes":  101031
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite04_Combs.bc26",
+        "Bytes":  101080
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite05_Spirals.bc26",
+        "Bytes":  88978
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite09_Combs.bc26",
+        "Bytes":  100618
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite10_Spirals.bc26",
+        "Bytes":  100500
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite14_Combs.bc26",
+        "Bytes":  100429
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite15_Spirals.bc26",
+        "Bytes":  97707
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite19_Combs.bc26",
+        "Bytes":  103834
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite20_Spirals.bc26",
+        "Bytes":  102219
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite24_Combs.bc26",
+        "Bytes":  104287
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite25_Spirals.bc26",
+        "Bytes":  93733
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite29_Combs.bc26",
+        "Bytes":  103901
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite30_Spirals.bc26",
+        "Bytes":  88920
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite34_Combs.bc26",
+        "Bytes":  102642
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite35_Spirals.bc26",
+        "Bytes":  101422
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite39_Combs.bc26",
+        "Bytes":  102733
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e8/PathSuite40_Spirals.bc26",
+        "Bytes":  101369
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite04_Combs.bc26",
+        "Bytes":  101104
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite05_Spirals.bc26",
+        "Bytes":  88449
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite09_Combs.bc26",
+        "Bytes":  100310
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite10_Spirals.bc26",
+        "Bytes":  100447
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite14_Combs.bc26",
+        "Bytes":  99982
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite15_Spirals.bc26",
+        "Bytes":  95912
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite19_Combs.bc26",
+        "Bytes":  103621
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite20_Spirals.bc26",
+        "Bytes":  102094
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite24_Combs.bc26",
+        "Bytes":  104023
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite25_Spirals.bc26",
+        "Bytes":  91996
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite29_Combs.bc26",
+        "Bytes":  103527
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite30_Spirals.bc26",
+        "Bytes":  88752
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite34_Combs.bc26",
+        "Bytes":  102586
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite35_Spirals.bc26",
+        "Bytes":  101159
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite39_Combs.bc26",
+        "Bytes":  102570
+    },
+    {
+        "ReplayPath":  "matches/rtaa-expansion-sweep/e9/PathSuite40_Spirals.bc26",
+        "Bytes":  100932
+    }
+]

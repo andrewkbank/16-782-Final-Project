@@ -29,7 +29,9 @@ public final class LearningRealTimeAStar {
     private static final int HEURISTIC_MASK = (1 << HEURISTIC_BITS) - 1;
     private static final int INF = 1_000_000;
 
+    private static final byte PASSABLE = 1;
     private static final byte BLOCKED = 2;
+    private static final byte BLIND_BLOCKED = 3;
     private static final byte OPEN = 1;
     private static final byte CLOSED = 2;
 
@@ -65,6 +67,16 @@ public final class LearningRealTimeAStar {
     private int nodeCount;
     private int openSize;
     private int expandedCount;
+    // Allocated only by the bytecode-exempt visual debugger, never by search.
+    private HeuristicOverlay debugOverlay;
+
+    /** mode: 0=control, 1=all tiles, 2=numerically raised tiles. Requires -Pdebug=true. */
+    public void debug_draw(int mode, boolean searchTurn) throws GameActionException {
+        if (rc.getTeam() != battlecode.common.Team.A || target == null) return;
+        if (debugOverlay == null) debugOverlay = new HeuristicOverlay(rc, width, height);
+        debugOverlay.draw(mode, searchTurn, target, adaptiveHeuristic, terrain,
+                state, priority, parent, status, nodeCount, expandedCount);
+    }
 
     public LearningRealTimeAStar(RobotController rc) {
         this.rc = rc;
@@ -83,24 +95,38 @@ public final class LearningRealTimeAStar {
         adaptiveHeuristic.replace(0, emptyNodes.length(), emptyNodes);
     }
 
+    private int additionalReserve;
+
     public void moveTo(MapLocation newTarget) throws GameActionException {
+        Direction direction = plan(newTarget, 0);
+        if (direction != null) execute(direction);
+    }
+
+    /** Complete search and learning without moving; reserve extra caller work. */
+    public Direction plan(MapLocation newTarget, int extraReserve) throws GameActionException {
+        additionalReserve = Math.max(0, extraReserve);
         expandedCount = 0;
         if (newTarget == null || rc.getLocation().equals(newTarget)) {
-            return;
+            return null;
         }
         if (!newTarget.equals(target)) {
             reset(newTarget);
         }
 
         observeTerrain();
-        if (!rc.isMovementReady()) {
-            return;
+        if (!rc.isMovementReady() && additionalReserve == 0) {
+            return null;
         }
 
         int start = index(rc.getLocation().x, rc.getLocation().y);
         int frontierNode = limitedLookahead(start);
         if (frontierNode < 0) {
-            return;
+            if (clearBlindBlocked()) {
+                frontierNode = limitedLookahead(start);
+            }
+            if (frontierNode < 0) {
+                return null;
+            }
         }
         updateHeuristics();
 
@@ -108,19 +134,67 @@ public final class LearningRealTimeAStar {
         while (parent[firstNode] != 0 && parent[firstNode] != firstNode) {
             firstNode = parent[firstNode];
         }
-        Direction direction = directionFrom(start, state[firstNode]);
-        if (!step(direction)) {
-            step(bestLegalNeighbor());
-        }
+        return directionFrom(start, state[firstNode]);
+    }
+
+    /** Execute one proposal, with the standalone planner's legal-neighbor fallback. */
+    public boolean execute(Direction direction) throws GameActionException {
+        if (!rc.isMovementReady()) return false;
+        return step(direction) || step(bestLegalNeighbor());
+    }
+
+    /** Learned value, or optimistic Chebyshev distance for an unseen state. */
+    public int estimate(MapLocation location) {
+        if (target == null || !rc.onTheMap(location)) return INF;
+        return heuristic(index(location.x, location.y));
+    }
+
+    /** Update the terrain map without running a search. */
+    public void observe() {
+        observeTerrain();
     }
 
     private void observeTerrain() {
+        observeMapInfos();
+        if (!rc.isMovementReady()) {
+            return;
+        }
+        MapLocation current = rc.getLocation();
+        Direction direction = Direction.NORTH;
+        for (int remaining = 8; remaining-- > 0; direction = direction.rotateRight()) {
+            MapLocation neighbor = current.add(direction);
+            if (!rc.onTheMap(neighbor) || rc.canSenseLocation(neighbor)) {
+                continue;
+            }
+            int idx = index(neighbor.x, neighbor.y);
+            if (rc.canMove(direction)) {
+                terrain[idx] = PASSABLE;
+            } else if (terrain[idx] == 0) {
+                // Unknown blind-spot obstructions may be walls or robots; keep
+                // previously sensed PASSABLE tiles passable for multi-agent safety.
+                terrain[idx] = BLIND_BLOCKED;
+            }
+        }
+    }
+
+    private void observeMapInfos() {
         MapInfo[] nearby = rc.senseNearbyMapInfos();
         for (int i = nearby.length; --i >= 0;) {
             MapInfo info = nearby[i];
             MapLocation location = info.getMapLocation();
-            terrain[index(location.x, location.y)] = info.isPassable() ? (byte) 1 : BLOCKED;
+            terrain[index(location.x, location.y)] = info.isPassable() ? PASSABLE : BLOCKED;
         }
+    }
+
+    private boolean clearBlindBlocked() {
+        boolean cleared = false;
+        for (int i = terrain.length; --i >= 0;) {
+            if (terrain[i] == BLIND_BLOCKED) {
+                terrain[i] = 0;
+                cleared = true;
+            }
+        }
+        return cleared;
     }
 
     private int limitedLookahead(int start) {
@@ -146,7 +220,7 @@ public final class LearningRealTimeAStar {
         int bestNode = -1;
         while (openSize > 0
                 && expandedCount < MAX_EXPANSIONS
-                && Clock.getBytecodesLeft() > learningReserve(expandedCount + 1) + 2_000) {
+                && Clock.getBytecodesLeft() > learningReserve(expandedCount + 1) + 2_000 + additionalReserve) {
             int currentNode = pop();
             int currentState = state[currentNode];
             if (currentState == targetIndex) {
@@ -168,7 +242,7 @@ public final class LearningRealTimeAStar {
                 int neighborNode = -1;
                 if (north) {
                     int neighborState = currentState + width;
-                    if (terrain[neighborState] != BLOCKED) {
+                    if (terrain[neighborState] < BLOCKED) {
                         neighborNode = nodeByState.charAt(neighborState) - 1;
                         if (neighborNode < 0) {
                             neighborNode = nodeCount++;
@@ -202,7 +276,7 @@ public final class LearningRealTimeAStar {
                 int neighborNode = -1;
                 if (north && east) {
                     int neighborState = currentState + width + 1;
-                    if (terrain[neighborState] != BLOCKED) {
+                    if (terrain[neighborState] < BLOCKED) {
                         neighborNode = nodeByState.charAt(neighborState) - 1;
                         if (neighborNode < 0) {
                             neighborNode = nodeCount++;
@@ -236,7 +310,7 @@ public final class LearningRealTimeAStar {
                 int neighborNode = -1;
                 if (east) {
                     int neighborState = currentState + 1;
-                    if (terrain[neighborState] != BLOCKED) {
+                    if (terrain[neighborState] < BLOCKED) {
                         neighborNode = nodeByState.charAt(neighborState) - 1;
                         if (neighborNode < 0) {
                             neighborNode = nodeCount++;
@@ -270,7 +344,7 @@ public final class LearningRealTimeAStar {
                 int neighborNode = -1;
                 if (south && east) {
                     int neighborState = currentState - width + 1;
-                    if (terrain[neighborState] != BLOCKED) {
+                    if (terrain[neighborState] < BLOCKED) {
                         neighborNode = nodeByState.charAt(neighborState) - 1;
                         if (neighborNode < 0) {
                             neighborNode = nodeCount++;
@@ -304,7 +378,7 @@ public final class LearningRealTimeAStar {
                 int neighborNode = -1;
                 if (south) {
                     int neighborState = currentState - width;
-                    if (terrain[neighborState] != BLOCKED) {
+                    if (terrain[neighborState] < BLOCKED) {
                         neighborNode = nodeByState.charAt(neighborState) - 1;
                         if (neighborNode < 0) {
                             neighborNode = nodeCount++;
@@ -338,7 +412,7 @@ public final class LearningRealTimeAStar {
                 int neighborNode = -1;
                 if (south && west) {
                     int neighborState = currentState - width - 1;
-                    if (terrain[neighborState] != BLOCKED) {
+                    if (terrain[neighborState] < BLOCKED) {
                         neighborNode = nodeByState.charAt(neighborState) - 1;
                         if (neighborNode < 0) {
                             neighborNode = nodeCount++;
@@ -372,7 +446,7 @@ public final class LearningRealTimeAStar {
                 int neighborNode = -1;
                 if (west) {
                     int neighborState = currentState - 1;
-                    if (terrain[neighborState] != BLOCKED) {
+                    if (terrain[neighborState] < BLOCKED) {
                         neighborNode = nodeByState.charAt(neighborState) - 1;
                         if (neighborNode < 0) {
                             neighborNode = nodeCount++;
@@ -406,7 +480,7 @@ public final class LearningRealTimeAStar {
                 int neighborNode = -1;
                 if (north && west) {
                     int neighborState = currentState + width - 1;
-                    if (terrain[neighborState] != BLOCKED) {
+                    if (terrain[neighborState] < BLOCKED) {
                         neighborNode = nodeByState.charAt(neighborState) - 1;
                         if (neighborNode < 0) {
                             neighborNode = nodeCount++;
@@ -562,7 +636,7 @@ public final class LearningRealTimeAStar {
             if (!rc.onTheMap(neighborLocation)) continue;
             int neighbor = index(neighborLocation.x, neighborLocation.y);
             int value = 1 + heuristic(neighbor);
-            if (terrain[neighbor] != BLOCKED
+            if (terrain[neighbor] < BLOCKED
                     && value < bestValue
                     && rc.canMove(direction)) {
                 bestValue = value;
@@ -587,6 +661,7 @@ public final class LearningRealTimeAStar {
                 return false;
             }
             rc.turn(direction);
+            observeMapInfos();
         }
         if (rc.canMoveForward()) {
             rc.moveForward();

@@ -1,0 +1,124 @@
+<div id="hybrid-route-explorer">
+  <h2>Hybrid route explorer</h2>
+  <div class="viz-controls">
+    <label class="form-label">Scenario<select class="form-select" id="hybrid-scenario"></select></label>
+    <label class="form-label">Assignment / robot<select class="form-select" id="hybrid-episode"></select></label>
+  </div>
+  <div id="hybrid-outcome" aria-live="polite"></div>
+  <svg id="hybrid-map" role="img" aria-label="Recorded robot route and static optimal route on the actual map"></svg>
+  <div class="viz-row hybrid-legend text-small">
+    <span><span class="hybrid-swatch hybrid-actual"></span>Recorded route</span>
+    <span><span class="hybrid-swatch hybrid-optimal"></span>Static optimum (omniscient)</span>
+    <span><span class="hybrid-square hybrid-king"></span>King footprint</span>
+    <span><span class="hybrid-square hybrid-wall"></span>Wall / dirt</span>
+    <span>○ Start · ◇ Goal · ● Current position</span>
+  </div>
+  <div>
+    <label class="form-label" for="hybrid-round">Round <output id="hybrid-round-value" class="tabular-nums"></output></label>
+    <input class="form-range" id="hybrid-round" type="range" min="0" max="1" value="0">
+    <div class="viz-row"><button class="btn" id="hybrid-play" type="button">Play</button><span id="hybrid-position" class="tabular-nums"></span></div>
+  </div>
+</div>
+<style>
+#hybrid-route-explorer {display:grid;gap:calc(var(--font-size-base)*.8);color:var(--foreground)}
+#hybrid-route-explorer #hybrid-map {display:block;width:100%;overflow:visible}
+#hybrid-route-explorer .hybrid-legend {row-gap:calc(var(--font-size-base)*.5)}
+#hybrid-route-explorer .hybrid-swatch {display:inline-block;width:22px;height:0;vertical-align:middle;margin-inline-end:5px}
+#hybrid-route-explorer .hybrid-actual {border-top:2px solid var(--viz-series-1)}
+#hybrid-route-explorer .hybrid-optimal {border-top:2px dashed var(--viz-series-2)}
+#hybrid-route-explorer .hybrid-square {display:inline-block;width:10px;height:10px;vertical-align:middle;margin-inline-end:5px;background:var(--muted-foreground)}
+#hybrid-route-explorer .hybrid-wall {opacity:.25}
+#hybrid-route-explorer .hybrid-king {opacity:.7}
+#hybrid-route-explorer .hybrid-map-text {fill:var(--muted-foreground)}
+</style>
+<script type="application/json" id="hybrid-route-data">__ROUTE_DATA__</script>
+<script>
+(() => {
+  const root=document.getElementById('hybrid-route-explorer');
+  const data=JSON.parse(document.getElementById('hybrid-route-data').textContent);
+  const scenario=root.querySelector('#hybrid-scenario'),episode=root.querySelector('#hybrid-episode');
+  const slider=root.querySelector('#hybrid-round'),outcome=root.querySelector('#hybrid-outcome');
+  const svg=root.querySelector('#hybrid-map'),position=root.querySelector('#hybrid-position');
+  const roundValue=root.querySelector('#hybrid-round-value'),play=root.querySelector('#hybrid-play');
+  const names={'suite':'Path suite','escape':'Fresh escape','concave-fixed':'Concave · fixed targets',
+    'traffic':'Traffic','trap':'Boundary trap','obstruction':'Obstruction repro','special-fixed':'Other fixed targets'};
+  const shortBot=b=>b.replace('traffichybrid','').replace('hybridrepro','');
+  let active=null,current=null,frame=0,timer=null;
+  const NS='http://www.w3.org/2000/svg';
+  function element(tag,attrs={},text){const el=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);if(text!==undefined)el.textContent=text;return el;}
+  function add(tag,attrs,text){const e=element(tag,attrs,text);svg.appendChild(e);return e;}
+  for(const group of Object.keys(names)){
+    const opt=document.createElement('optgroup');opt.label=names[group];
+    for(const c of data.cases.filter(c=>c.group===group)){
+      const o=document.createElement('option');o.value=c.id;o.textContent=c.map+(group==='traffic'||group==='obstruction'?' · '+shortBot(c.bot):'');opt.appendChild(o);
+    }scenario.appendChild(opt);
+  }
+  function stop(){if(timer!==null){clearInterval(timer);timer=null;}play.textContent='Play';}
+  function save(){window.openai?.setWidgetState?.({modelContent:{scenario:active.id,robot:current.robot,assignmentRound:current.round,round:frame},
+    privateContent:{caseId:active.id,episodeIndex:+episode.value,round:frame}})?.catch(()=>{});}
+  function selectCase(id,index=0,round=null){
+    stop();active=data.cases.find(c=>c.id===id)||data.cases[0];scenario.value=active.id;
+    episode.replaceChildren();active.episodes.forEach((e,i)=>{const o=document.createElement('option');o.value=i;
+      o.textContent=`Robot ${e.robot} · assigned ${e.round} · (${e.goal.join(', ')}) · ${e.classification==='reachable'?e.status:e.classification+' goal'}`;
+      episode.appendChild(o);});
+    selectEpisode(Math.max(0,Math.min(active.episodes.length-1,index)),round);
+  }
+  function selectEpisode(index,round=null){
+    stop();episode.value=index;current=active.episodes[index];
+    frame=Math.max(current.round,Math.min(current.finish,round??current.round));
+    slider.min=current.round;slider.max=current.finish;slider.value=frame;
+    play.disabled=current.finish<=current.round;
+    const status=current.classification==='reachable'?(current.status==='reached'?'Reached':'Reachable · unfinished'):'Invalid goal · '+current.classification.replaceAll('_',' ');
+    outcome.textContent=`${status} · ${current.moves.toLocaleString()} moves · ${current.optimal===null?'no static route':current.optimal+' optimal'} · ${current.revisits.toLocaleString()} revisiting moves`;
+    draw();
+  }
+  function draw(){
+    if(!current)return;
+    const map=data.maps[active.map],W=Math.max(280,root.clientWidth),H=Math.min(520,Math.max(300,W*.72));
+    svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.replaceChildren();
+    add('title',{},`${active.map}: robot ${current.robot}, round ${frame}`);
+    add('desc',{},`Recorded positions from an engine replay. ${current.classification==='reachable'?'Dashed line shows the shortest static route.':'This exact goal is not reachable.'}`);
+    const shown=active.group==='traffic'?active.episodes:[current];
+    const pts=shown.flatMap(e=>[...e.path,e.start,e.goal,...(e.bfs||[])]);
+    let xmin=Math.max(0,Math.min(...pts.map(p=>p[0]))-2),xmax=Math.min(map.width-1,Math.max(...pts.map(p=>p[0]))+2);
+    let ymin=Math.max(0,Math.min(...pts.map(p=>p[1]))-2),ymax=Math.min(map.height-1,Math.max(...pts.map(p=>p[1]))+2);
+    const nx=xmax-xmin+1,ny=ymax-ymin+1,cell=Math.min((W-62)/nx,(H-50)/ny);
+    const left=(W-nx*cell)/2,top=18+(H-50-ny*cell)/2;
+    const xy=p=>[left+(p[0]-xmin+.5)*cell,top+(ymax-p[1]+.5)*cell];
+    add('rect',{x:left,y:top,width:nx*cell,height:ny*cell,fill:'var(--background)'});
+    for(const [list,opacity,label] of [[map.walls,.25,'Wall'],[map.dirt,.35,'Dirt'],[map.kings,.7,'King footprint']])for(const n of list){
+      const p=[n%map.width,Math.floor(n/map.width)];if(p[0]<xmin||p[0]>xmax||p[1]<ymin||p[1]>ymax)continue;
+      const [x,y]=xy(p);add('rect',{x:x-cell/2,y:y-cell/2,width:cell,height:cell,fill:'var(--muted-foreground)',opacity,'data-tooltip':`${label} (${p.join(', ')})`});
+    }
+    const tick=Math.max(1,Math.ceil(Math.max(nx,ny)/7));
+    for(let x=Math.ceil(xmin/tick)*tick;x<=xmax;x+=tick){const sx=xy([x,ymin])[0];add('text',{x:sx,y:top+ny*cell+20,'text-anchor':'middle',class:'hybrid-map-text text-small'},x);}
+    for(let y=Math.ceil(ymin/tick)*tick;y<=ymax;y+=tick){const sy=xy([xmin,y])[1];add('text',{x:left-9,y:sy+4,'text-anchor':'end',class:'hybrid-map-text text-small'},y);}
+    add('text',{x:left+nx*cell,y:top+ny*cell+36,'text-anchor':'end',class:'hybrid-map-text text-small'},'x (tiles)');
+    add('text',{x:left,y:top-5,class:'hybrid-map-text text-small'},'y');
+    function line(points,attrs){add('polyline',{points:points.map(p=>xy(p).join(',')).join(' '),fill:'none',...attrs});}
+    if(current.bfs)line(current.bfs,{'stroke':'var(--viz-series-2)','stroke-width':2,'stroke-dasharray':'5 4','pointer-events':'none'});
+    for(const e of shown){const i=Math.max(0,Math.min(e.path.length-1,frame-e.round)),selected=e===current;
+      line(e.path.slice(0,i+1),{stroke:selected?'var(--viz-series-1)':'var(--muted-foreground)','stroke-width':selected?2.5:1,opacity:selected?1:.4,'pointer-events':'none'});
+      const [x,y]=xy(e.path[i]);add('circle',{cx:x,cy:y,r:Math.max(3,Math.min(7,cell*.3)),fill:selected?'var(--viz-series-1)':'var(--viz-series-4)',stroke:'var(--background)','stroke-width':1,
+        'data-tooltip':`Robot ${e.robot}: (${e.path[i].join(', ')}) at round ${frame}`});
+    }
+    const [sx,sy]=xy(current.start),[gx,gy]=xy(current.goal),r=Math.max(4,Math.min(8,cell*.35));
+    add('circle',{cx:sx,cy:sy,r,fill:'none',stroke:'var(--viz-series-1)','stroke-width':2,'data-tooltip':`Start (${current.start.join(', ')})`});
+    add('polygon',{points:`${gx},${gy-r} ${gx+r},${gy} ${gx},${gy+r} ${gx-r},${gy}`,fill:'var(--viz-series-3)',stroke:'var(--foreground)','stroke-width':1,'data-tooltip':`Goal (${current.goal.join(', ')})`});
+    const index=Math.max(0,Math.min(current.path.length-1,frame-current.round));
+    roundValue.textContent=`${frame} / ${current.finish}`;position.textContent=`Robot ${current.robot} · tile (${current.path[index].join(', ')})`;
+    svg.setAttribute('aria-label',`${active.map}, robot ${current.robot} at (${current.path[index].join(', ')}) in round ${frame}. ${outcome.textContent}`);
+  }
+  scenario.addEventListener('change',()=>{selectCase(scenario.value);save();});
+  episode.addEventListener('change',()=>{selectEpisode(+episode.value);save();});
+  slider.addEventListener('input',()=>{stop();frame=+slider.value;draw();});
+  slider.addEventListener('change',save);
+  play.addEventListener('click',()=>{if(timer!==null){stop();save();return;}if(frame>=current.finish)frame=current.round;play.textContent='Pause';
+    timer=setInterval(()=>{frame=Math.min(current.finish,frame+1);slider.value=frame;draw();if(frame>=current.finish){stop();save();}},matchMedia('(prefers-reduced-motion: reduce)').matches?400:100);});
+  function applyState(state){const s=state?.privateContent??state;const id=s?.caseId??data.cases.find(c=>c.bot==='kingdiagonalhybridrepro')?.id;
+    selectCase(id,s?.episodeIndex??0,s?.round??8);}
+  applyState(window.openai?.widgetState);
+  window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState)applyState(e.detail.globals.widgetState);});
+  new ResizeObserver(draw).observe(root);
+})();
+</script>
