@@ -6,6 +6,7 @@ import battlecode.common.GameActionException;
 import battlecode.common.MapInfo;
 import battlecode.common.MapLocation;
 import battlecode.common.RobotController;
+import bubble.VisitBubble;
 
 /**
  * Bounded-lookahead LRTA* (LSS-LRTA*) on an optimistic eight-neighbor grid.
@@ -39,6 +40,7 @@ public final class LearningRealTimeAStar {
     private final int width;
     private final int height;
     private final byte[] terrain;
+    private final VisitBubble bubble;
 
     // Zero denotes an unseen entry; stored values are encoded as value + 1.
     private final StringBuilder adaptiveHeuristic;
@@ -79,6 +81,10 @@ public final class LearningRealTimeAStar {
     }
 
     public LearningRealTimeAStar(RobotController rc) {
+        this(rc, false);
+    }
+
+    public LearningRealTimeAStar(RobotController rc, boolean useBubble) {
         this.rc = rc;
         width = rc.getMapWidth();
         height = rc.getMapHeight();
@@ -87,12 +93,14 @@ public final class LearningRealTimeAStar {
         emptyNodes = String.valueOf((char) 0).repeat(tileCount);
         nodeByState = new StringBuilder(emptyNodes);
         adaptiveHeuristic = new StringBuilder(emptyNodes);
+        bubble = useBubble ? new VisitBubble(width, height) : null;
     }
 
     public void reset(MapLocation newTarget) {
         target = newTarget;
         targetIndex = index(newTarget.x, newTarget.y);
         adaptiveHeuristic.replace(0, emptyNodes.length(), emptyNodes);
+        if (bubble != null) bubble.clear();
     }
 
     private int additionalReserve;
@@ -113,6 +121,10 @@ public final class LearningRealTimeAStar {
             reset(newTarget);
         }
 
+        if (bubble != null) {
+            MapLocation here = rc.getLocation();
+            bubble.visit(here.x, here.y);
+        }
         observeTerrain();
         if (!rc.isMovementReady() && additionalReserve == 0) {
             return null;
@@ -264,6 +276,7 @@ public final class LearningRealTimeAStar {
                                         Math.abs(neighborState / width - targetY));
                                 adaptiveHeuristic.setCharAt(neighborState, (char) (heuristic + 1));
                             }
+                            if (bubble != null && neighborState != targetIndex) heuristic += bubble.get(neighborState);
                             priority[neighborNode] = priorityKey(
                                     nextCost + heuristic, heuristic, neighborState);
                             parent[neighborNode] = currentNode;
@@ -298,6 +311,7 @@ public final class LearningRealTimeAStar {
                                         Math.abs(neighborState / width - targetY));
                                 adaptiveHeuristic.setCharAt(neighborState, (char) (heuristic + 1));
                             }
+                            if (bubble != null && neighborState != targetIndex) heuristic += bubble.get(neighborState);
                             priority[neighborNode] = priorityKey(
                                     nextCost + heuristic, heuristic, neighborState);
                             parent[neighborNode] = currentNode;
@@ -332,6 +346,7 @@ public final class LearningRealTimeAStar {
                                         Math.abs(neighborState / width - targetY));
                                 adaptiveHeuristic.setCharAt(neighborState, (char) (heuristic + 1));
                             }
+                            if (bubble != null && neighborState != targetIndex) heuristic += bubble.get(neighborState);
                             priority[neighborNode] = priorityKey(
                                     nextCost + heuristic, heuristic, neighborState);
                             parent[neighborNode] = currentNode;
@@ -366,6 +381,7 @@ public final class LearningRealTimeAStar {
                                         Math.abs(neighborState / width - targetY));
                                 adaptiveHeuristic.setCharAt(neighborState, (char) (heuristic + 1));
                             }
+                            if (bubble != null && neighborState != targetIndex) heuristic += bubble.get(neighborState);
                             priority[neighborNode] = priorityKey(
                                     nextCost + heuristic, heuristic, neighborState);
                             parent[neighborNode] = currentNode;
@@ -400,6 +416,7 @@ public final class LearningRealTimeAStar {
                                         Math.abs(neighborState / width - targetY));
                                 adaptiveHeuristic.setCharAt(neighborState, (char) (heuristic + 1));
                             }
+                            if (bubble != null && neighborState != targetIndex) heuristic += bubble.get(neighborState);
                             priority[neighborNode] = priorityKey(
                                     nextCost + heuristic, heuristic, neighborState);
                             parent[neighborNode] = currentNode;
@@ -434,6 +451,7 @@ public final class LearningRealTimeAStar {
                                         Math.abs(neighborState / width - targetY));
                                 adaptiveHeuristic.setCharAt(neighborState, (char) (heuristic + 1));
                             }
+                            if (bubble != null && neighborState != targetIndex) heuristic += bubble.get(neighborState);
                             priority[neighborNode] = priorityKey(
                                     nextCost + heuristic, heuristic, neighborState);
                             parent[neighborNode] = currentNode;
@@ -468,6 +486,7 @@ public final class LearningRealTimeAStar {
                                         Math.abs(neighborState / width - targetY));
                                 adaptiveHeuristic.setCharAt(neighborState, (char) (heuristic + 1));
                             }
+                            if (bubble != null && neighborState != targetIndex) heuristic += bubble.get(neighborState);
                             priority[neighborNode] = priorityKey(
                                     nextCost + heuristic, heuristic, neighborState);
                             parent[neighborNode] = currentNode;
@@ -502,6 +521,7 @@ public final class LearningRealTimeAStar {
                                         Math.abs(neighborState / width - targetY));
                                 adaptiveHeuristic.setCharAt(neighborState, (char) (heuristic + 1));
                             }
+                            if (bubble != null && neighborState != targetIndex) heuristic += bubble.get(neighborState);
                             priority[neighborNode] = priorityKey(
                                     nextCost + heuristic, heuristic, neighborState);
                             parent[neighborNode] = currentNode;
@@ -597,8 +617,9 @@ public final class LearningRealTimeAStar {
             expanded[remaining - 1] = closest;
             status[closest] = 3; // settled
             int cell = state[closest];
-            int previous = heuristicValue(priority[closest]);
-            adaptiveHeuristic.setCharAt(cell, (char) (Math.max(previous, best) + 1));
+            int extra = bubble == null ? 0 : bubble.get(cell);
+            int previous = heuristicValue(priority[closest]) - extra;
+            adaptiveHeuristic.setCharAt(cell, (char) (Math.max(previous, best - extra) + 1));
             int edge = closest * 8;
             int candidate = best + 1;
             int n0 = edges[edge + 0];
@@ -704,11 +725,12 @@ public final class LearningRealTimeAStar {
 
     private int heuristic(int searchState) {
         int cached = adaptiveHeuristic.charAt(searchState) - 1;
-        if (cached >= 0) return cached;
-        int base = Math.max(Math.abs(searchState % width - target.x),
-                Math.abs(searchState / width - target.y));
-        adaptiveHeuristic.setCharAt(searchState, (char) (base + 1));
-        return base;
+        if (cached < 0) {
+            cached = Math.max(Math.abs(searchState % width - target.x),
+                    Math.abs(searchState / width - target.y));
+            adaptiveHeuristic.setCharAt(searchState, (char) (cached + 1));
+        }
+        return cached + (bubble == null || searchState == targetIndex ? 0 : bubble.get(searchState));
     }
 
     private void push(int node) {

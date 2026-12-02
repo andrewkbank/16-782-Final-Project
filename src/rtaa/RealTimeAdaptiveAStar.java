@@ -8,6 +8,7 @@ import battlecode.common.MapLocation;
 import battlecode.common.RobotController;
 
 import java.util.Arrays;
+import bubble.VisitBubble;
 
 /**
  * Bounded Real-Time Adaptive A* (RTAA*) on the eight-neighbor Battlecode grid.
@@ -52,6 +53,7 @@ public final class RealTimeAdaptiveAStar {
     private final int width;
     private final int height;
     private final byte[] terrain;
+    private final VisitBubble bubble;
 
     // The upper bits are a target/search generation, avoiding map-sized fills.
     private final int[] adaptiveHeuristic;
@@ -80,6 +82,10 @@ public final class RealTimeAdaptiveAStar {
     private int expandedCount;
 
     public RealTimeAdaptiveAStar(RobotController rc) {
+        this(rc, false);
+    }
+
+    public RealTimeAdaptiveAStar(RobotController rc, boolean useBubble) {
         this.rc = rc;
         width = rc.getMapWidth();
         height = rc.getMapHeight();
@@ -87,11 +93,13 @@ public final class RealTimeAdaptiveAStar {
         terrain = new byte[tileCount];
         adaptiveHeuristic = new int[tileCount];
         nodeByState = new int[tileCount];
+        bubble = useBubble ? new VisitBubble(width, height) : null;
     }
 
     public void reset(MapLocation newTarget) {
         target = newTarget;
         targetIndex = index(newTarget.x, newTarget.y);
+        if (bubble != null) bubble.clear();
         targetGeneration++;
         if (targetGeneration >= (1 << (31 - HEURISTIC_BITS))) {
             Arrays.fill(adaptiveHeuristic, 0);
@@ -108,6 +116,10 @@ public final class RealTimeAdaptiveAStar {
             reset(newTarget);
         }
 
+        if (bubble != null) {
+            MapLocation here = rc.getLocation();
+            bubble.visit(here.x, here.y);
+        }
         observeTerrain();
         if (!rc.isMovementReady()) {
             return;
@@ -227,8 +239,8 @@ public final class RealTimeAdaptiveAStar {
         int bestF = fValue(priority[frontierNode]);
         for (int i = expandedCount; --i >= 0;) {
             int node = expanded[i];
-            int learned = bestF - g[node];
             int searchState = state[node];
+            int learned = bestF - g[node] - (bubble == null ? 0 : bubble.get(searchState));
             int packed = adaptiveHeuristic[searchState];
             int previous = (packed & ~HEURISTIC_MASK) == targetPrefix
                     ? packed & HEURISTIC_MASK
@@ -317,7 +329,8 @@ public final class RealTimeAdaptiveAStar {
         int learned = (packed & ~HEURISTIC_MASK) == targetPrefix
                 ? packed & HEURISTIC_MASK
                 : 0;
-        return Math.max(base, learned);
+        int value = Math.max(base, learned);
+        return value + (bubble == null || searchState == targetIndex ? 0 : bubble.get(searchState));
     }
 
     private void push(int node) {
