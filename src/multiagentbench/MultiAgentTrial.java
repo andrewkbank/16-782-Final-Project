@@ -4,6 +4,7 @@ import battlecode.common.*;
 import hybrid.HybridNavigator;
 import lrta.LearningRealTimeAStar;
 import pathplanner.BugNav;
+import rtaa.RealTimeAdaptiveAStar;
 
 /**
  * Isolated multi-agent benchmark harness spanning solo controls, same-team
@@ -56,6 +57,8 @@ public final class MultiAgentTrial {
         BugNav bug = !isKing && planner == 0 ? new BugNav(rc) : null;
         LearningRealTimeAStar lrta = !isKing && planner == 1 ? new LearningRealTimeAStar(rc) : null;
         HybridNavigator hybrid = !isKing && planner == 2 ? new HybridNavigator(rc) : null;
+        RealTimeAdaptiveAStar bubbleRtaa = !isKing && planner == 3 ? new RealTimeAdaptiveAStar(rc, true) : null;
+        LearningRealTimeAStar bubbleLrta = !isKing && planner == 4 ? new LearningRealTimeAStar(rc, true) : null;
 
         int rank = -1;
         int built = 0;
@@ -90,6 +93,8 @@ public final class MultiAgentTrial {
                             case 0 -> bug.reset();
                             case 1 -> lrta.reset(target);
                             case 2 -> hybrid.reset();
+                            case 3 -> bubbleRtaa.reset(target);
+                            case 4 -> bubbleLrta.reset(target);
                         }
                         rc.setIndicatorString("PATH_TARGET:" + target.x + "," + target.y);
                         announced = true;
@@ -102,6 +107,8 @@ public final class MultiAgentTrial {
                                 rc.setIndicatorString(hybrid.isRecovering()
                                         ? "LRTA_RECOVERY:" + hybrid.getLastReason() : "BUGNAV");
                             }
+                            case 3 -> bubbleRtaa.moveTo(target);
+                            case 4 -> bubbleLrta.moveTo(target);
                         }
                     }
                     boolean recovering = planner == 2 && hybrid.isRecovering();

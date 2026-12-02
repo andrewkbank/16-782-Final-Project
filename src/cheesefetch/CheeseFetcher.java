@@ -3,6 +3,8 @@ package cheesefetch;
 import battlecode.common.*;
 import hybrid.HybridNavigator;
 import pathplanner.BugNav;
+import rtaa.RealTimeAdaptiveAStar;
+import lrta.LearningRealTimeAStar;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -43,7 +45,7 @@ public final class CheeseFetcher {
         int ratsBuilt = 0;
         int spawnCursor = 0;
         MapLocation[] spawnRing = null;
-        String plannerName = planner == 0 ? "bugnav" : "hybrid";
+        String plannerName = plannerName(planner);
 
         while (true) {
             try {
@@ -128,8 +130,10 @@ public final class CheeseFetcher {
     private static void runBaby(RobotController rc, int planner) {
         BugNav bug = planner == 0 ? new BugNav(rc) : null;
         HybridNavigator hybrid = planner == 1 ? new HybridNavigator(rc) : null;
+        RealTimeAdaptiveAStar bubbleRtaa = planner == 2 ? new RealTimeAdaptiveAStar(rc, true) : null;
+        LearningRealTimeAStar bubbleLrta = planner == 3 ? new LearningRealTimeAStar(rc, true) : null;
         Random rng = new Random(6147L + SEED_OFFSET * 100_003L + rc.getID() * 31L);
-        String plannerName = planner == 0 ? "bugnav" : "hybrid";
+        String plannerName = plannerName(planner);
 
         MapLocation kingLoc = null;
         MapLocation target = null;
@@ -205,7 +209,7 @@ public final class CheeseFetcher {
                         target = kingLoc;
                         targetIsMine = false;
                         targetAge = 0;
-                        resetNav(planner, bug, hybrid);
+                        resetNav(planner, bug, hybrid, bubbleRtaa, bubbleLrta, target);
                     }
                 } else {
                     returning = false;
@@ -230,7 +234,7 @@ public final class CheeseFetcher {
                         target = pickForageTarget(rc, rng, kingLoc, localMines, minePick++);
                         targetIsMine = isKnownMine(rc, target, localMines);
                         targetAge = 0;
-                        resetNav(planner, bug, hybrid);
+                        resetNav(planner, bug, hybrid, bubbleRtaa, bubbleLrta, target);
                     }
                 }
 
@@ -240,8 +244,12 @@ public final class CheeseFetcher {
                 if (target != null) {
                     if (planner == 0) {
                         bug.moveTo(target);
-                    } else {
+                    } else if (planner == 1) {
                         hybrid.moveTo(target);
+                    } else if (planner == 2) {
+                        bubbleRtaa.moveTo(target);
+                    } else {
+                        bubbleLrta.moveTo(target);
                     }
 
                     // 4b. Deliver immediately if our step just brought us adjacent to the King's 3x3.
@@ -290,9 +298,22 @@ public final class CheeseFetcher {
         }
     }
 
-    private static void resetNav(int planner, BugNav bug, HybridNavigator hybrid) {
+    private static void resetNav(int planner, BugNav bug, HybridNavigator hybrid,
+            RealTimeAdaptiveAStar bubbleRtaa, LearningRealTimeAStar bubbleLrta, MapLocation target) {
         if (planner == 0) bug.reset();
-        else hybrid.reset();
+        else if (planner == 1) hybrid.reset();
+        else if (planner == 2) bubbleRtaa.reset(target);
+        else bubbleLrta.reset(target);
+    }
+
+    private static String plannerName(int planner) {
+        return switch (planner) {
+            case 0 -> "bugnav";
+            case 1 -> "hybrid";
+            case 2 -> "bubblertaa";
+            case 3 -> "bubblelrta";
+            default -> "unknown";
+        };
     }
 
     /** Transfers raw cheese to any tile of the Rat King's 3x3 footprint within reach. */

@@ -4,6 +4,7 @@ import battlecode.common.*;
 import hybrid.HybridNavigator;
 import lrta.LearningRealTimeAStar;
 import pathplanner.BugNav;
+import rtaa.RealTimeAdaptiveAStar;
 
 /** Controlled repros on the existing BugNavSingleAgentTrap map; no planner edits. */
 public final class NavigationRepro {
@@ -24,6 +25,8 @@ public final class NavigationRepro {
         HybridNavigator hybrid = !king && planner == 0 ? new HybridNavigator(rc) : null;
         BugNav bug = !king && planner == 1 ? new BugNav(rc) : null;
         LearningRealTimeAStar lrta = !king && planner == 2 ? new LearningRealTimeAStar(rc) : null;
+        RealTimeAdaptiveAStar bubbleRtaa = !king && planner == 3 ? new RealTimeAdaptiveAStar(rc, true) : null;
+        LearningRealTimeAStar bubbleLrta = !king && planner == 4 ? new LearningRealTimeAStar(rc, true) : null;
         boolean built = false, announced = false;
         while (true) {
             try {
@@ -48,6 +51,8 @@ public final class NavigationRepro {
                             case 0 -> hybrid.moveTo(goal);
                             case 1 -> bug.moveTo(goal);
                             case 2 -> lrta.moveTo(goal);
+                            case 3 -> bubbleRtaa.moveTo(goal);
+                            case 4 -> bubbleLrta.moveTo(goal);
                         }
                         String mode = planner == 0 ? (hybrid.isRecovering() ? "LRTA_RECOVERY" : "BUGNAV")
                                 + ":" + hybrid.getLastReason() : planner == 1 ? "BUGNAV" : "LRTA";

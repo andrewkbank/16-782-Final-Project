@@ -239,7 +239,8 @@ public final class LearningRealTimeAStar {
         int bestNode = -1;
         while (openSize > 0
                 && expandedCount < MAX_EXPANSIONS
-                && Clock.getBytecodesLeft() > learningReserve(expandedCount + 1) + 2_000 + additionalReserve) {
+                && Clock.getBytecodesLeft() > learningReserve(expandedCount + 1)
+                + 2_000 + additionalReserve + (bubble != null ? 2_000 : 0)) {
             int currentNode = pop();
             int currentState = state[currentNode];
             if (currentState == targetIndex
@@ -695,8 +696,15 @@ public final class LearningRealTimeAStar {
             observeMapInfos();
         }
         if (rc.canMoveForward()) {
-            rc.moveForward();
-            return true;
+            try {
+                rc.moveForward();
+                return true;
+            } catch (GameActionException e) {
+                // Dense swarms can invalidate an apparently legal move.
+                // Only Bubble LRTA treats this as a blocked step.
+                if (bubble == null) throw e;
+                return false;
+            }
         }
         return false;
     }

@@ -60,7 +60,7 @@ function readManifest(file) {
 
 function botFor(kind, p, mode = '') {
   if (kind === 'bench') return `${p}bench`;
-  if (kind === 'concave') return `concave${p}bench`;
+  if (kind === 'concave') return p.startsWith('bubble') ? `concave${p}` : `concave${p}bench`;
   if (kind === 'traffic') return `traffic${p}${mode}`;
   if (kind === 'ma') return `ma${p}${mode}`;
   if (kind === 'trap') return `${p}counterexample`;
@@ -75,6 +75,7 @@ function buildJobs(suites, p) {
   const trafficMaps = readManifest('maps/traffic-suite-maps.txt');
   const genMaps = readManifest('maps/generalization-suite-maps.txt');
   const maMaps = readManifest('maps/multiagent-suite-maps.txt');
+  const officialMaps = readManifest('maps/official-suite-maps.txt');
 
   // Dev split: first 15 PathSuite maps (3 per family, includes PathSuite09_Combs),
   // all 8 concave escapes, Traffic opposed2+opposed8, trap + kingdiagonal.
@@ -91,6 +92,12 @@ function buildJobs(suites, p) {
       }
       jobs.push({ group: 'trap', map: 'BugNavSingleAgentTrap', bot: botFor('trap', p), horizon: 2000 });
       jobs.push({ group: 'kingdiag', map: 'BugNavSingleAgentTrap', bot: botFor('kingdiag', p), horizon: 2000 });
+    } else if (suite === 'official-single') {
+      for (const m of officialMaps) jobs.push({ group: 'official-single', map: m, bot: botFor('bench', p), horizon: 2000 });
+    } else if (suite === 'traffic-opposed8') {
+      for (const m of trafficMaps) jobs.push({ group: 'traffic-opposed8', map: m, bot: botFor('traffic', p, 'opposed8'), horizon: 600 });
+    } else if (suite === 'ma-opposed12') {
+      for (const m of maMaps) jobs.push({ group: 'ma-opposed12', map: m, bot: botFor('ma', p, 'opposed12'), horizon: 600 });
     } else if (suite === 'path-full') {
       for (const m of pathMaps) jobs.push({ group: 'path-full', map: m, bot: botFor('bench', p), horizon: 2000 });
     } else if (suite === 'holdout-gen') {
