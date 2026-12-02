@@ -154,6 +154,12 @@ public final class LearningRealTimeAStar {
         observeTerrain();
     }
 
+    /** Whether a tile has been sensed as static passable floor. */
+    public boolean isKnownPassable(MapLocation location) {
+        return location != null && rc.onTheMap(location)
+                && terrain[index(location.x, location.y)] == PASSABLE;
+    }
+
     private void observeTerrain() {
         observeMapInfos();
         if (!rc.isMovementReady()) {
@@ -217,13 +223,17 @@ public final class LearningRealTimeAStar {
         int nodeCount = this.nodeCount;
         int targetX = target.x;
         int targetY = target.y;
+        boolean targetBlocked = terrain[targetIndex] >= BLOCKED;
         int bestNode = -1;
         while (openSize > 0
                 && expandedCount < MAX_EXPANSIONS
                 && Clock.getBytecodesLeft() > learningReserve(expandedCount + 1) + 2_000 + additionalReserve) {
             int currentNode = pop();
             int currentState = state[currentNode];
-            if (currentState == targetIndex) {
+            if (currentState == targetIndex
+                    || (targetBlocked
+                        && Math.max(Math.abs(currentState % width - targetX),
+                                Math.abs(currentState / width - targetY)) == 1)) {
                 bestNode = currentNode;
                 break;
             }

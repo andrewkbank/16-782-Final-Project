@@ -26,6 +26,7 @@ public class GuidedBugNavTest {
         public Object invoke(Object proxy, Method method, Object[] args) {
             return switch (method.getName()) {
                 case "getMapWidth", "getMapHeight" -> 20;
+                case "getTeam" -> Team.A;
                 case "getLocation" -> location;
                 case "getDirection" -> facing;
                 case "isMovementReady" -> ready;
@@ -120,6 +121,24 @@ public class GuidedBugNavTest {
         assertFalse(kbug.robotBlocked);
         assertNull(kbug.failure);
         assertNotEquals(new MapLocation(5, 5), kw.location);
+    }
+
+    @Test public void babyRatBlockingWallFollowScanTriggersRobotBlock() throws Exception {
+        World w = new World();
+        w.walls.add(new MapLocation(5, 6));   // Wall directly north (initial obstacle)
+        w.robots.add(new MapLocation(6, 6));  // Moving baby rat on NE wall-follow step
+        RobotController rc = w.controller();
+        LearningRealTimeAStar learner = new LearningRealTimeAStar(rc);
+        MapLocation goal = new MapLocation(5, 10); learner.reset(goal);
+        GuidedBugNav bug = new GuidedBugNav(rc, learner);
+        field(bug, "previousTarget", goal);
+        field(bug, "minDistToTarget", 1);
+        field(bug, "lastObstacleFound", new MapLocation(5, 6));
+        field(bug, "rotateRight", Boolean.TRUE);
+        bug.moveTo(goal);
+        assertTrue(bug.robotBlocked);
+        assertEquals("ROBOT_BLOCK", bug.failure);
+        assertEquals(new MapLocation(5, 5), w.location);
     }
 
     @Test public void repeatedStateSignalsBeforeHistoryIsErased() throws Exception {

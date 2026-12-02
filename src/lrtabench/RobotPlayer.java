@@ -7,6 +7,7 @@ import battlecode.common.MapLocation;
 import battlecode.common.RobotController;
 import battlecode.common.UnitType;
 import lrta.LearningRealTimeAStar;
+import pathplanner.BenchTarget;
 
 /**
  * Deterministic LRTA* benchmark entry point.
@@ -51,17 +52,27 @@ public final class RobotPlayer {
                     }
                 } else {
                     int epoch = (rc.getRoundNum() - 1) / TARGET_WINDOW_ROUNDS;
+                    boolean reached = false;
                     if (epoch != targetEpoch) {
                         targetEpoch = epoch;
                         target = deterministicTarget(
                                 spawn, rc.getMapWidth(), rc.getMapHeight(), epoch);
                         navigator.reset(target);
                         rc.setIndicatorString("PATH_TARGET:" + target.x + "," + target.y);
+                    } else if (BenchTarget.isReached(rc, target)) {
+                        reached = true;
+                        rc.setIndicatorString("REACHED");
                     } else {
                         navigator.moveTo(target);
+                        reached = BenchTarget.isReached(rc, target);
                         rc.setIndicatorString("LRTA_EXPANDED:" + navigator.getLastExpansionCount());
                     }
-                    rc.setIndicatorDot(target, 255, 64, 255);
+                    if (reached) {
+                        rc.setIndicatorDot(target, 0, 220, 80);
+                    } else {
+                        rc.setIndicatorDot(target, 255, 64, 255);
+                        rc.setIndicatorLine(rc.getLocation(), target, 255, 120, 0);
+                    }
                 }
             } catch (GameActionException e) {
                 System.out.println("Illegal action on round " + rc.getRoundNum());

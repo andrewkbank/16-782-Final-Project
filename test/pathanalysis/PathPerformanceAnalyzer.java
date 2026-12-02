@@ -165,19 +165,22 @@ public final class PathPerformanceAnalyzer {
                         current.finishIncomplete(previous.round(), "retargeted");
                         result.add(current);
                     }
-                    int optimal = shortestPathLength(
+                    GoalSpec spec = shortestPathToGoal(
                             map,
                             blocked,
                             observation.location(),
                             observation.announcedTarget());
-                    current = new Segment(observation, optimal);
+                    current = new Segment(observation, spec.optimalSteps(), spec.goalRadius());
+                    if (spec.optimalSteps() == 0) {
+                        current.finishReached(observation.round());
+                    }
                     previous = observation;
                     continue;
                 }
 
                 if (current != null && previous != null && !current.reached()) {
                     current.observe(previous, observation);
-                    if (observation.location().equals(current.target())) {
+                    if (current.isAtGoal(observation.location())) {
                         current.finishReached(observation.round());
                     }
                 }
@@ -214,19 +217,23 @@ public final class PathPerformanceAnalyzer {
         return blocked;
     }
 
-    private static int shortestPathLength(
+    private record GoalSpec(int optimalSteps, int goalRadius) {}
+
+    private static int chebyshev(MapLocation a, MapLocation b) {
+        return Math.max(Math.abs(a.x - b.x), Math.abs(a.y - b.y));
+    }
+
+    private static GoalSpec shortestPathToGoal(
             LiveMap map,
             boolean[] blocked,
             MapLocation start,
             MapLocation target) {
         if (!map.onTheMap(start) || !map.onTheMap(target)) {
-            return -1;
+            return new GoalSpec(-1, 0);
         }
         int startIndex = map.locationToIndex(start);
         int targetIndex = map.locationToIndex(target);
-        if (blocked[targetIndex] && startIndex != targetIndex) {
-            return -1;
-        }
+        boolean exactGoal = !blocked[targetIndex] || startIndex == targetIndex;
 
         int[] distance = new int[blocked.length];
         java.util.Arrays.fill(distance, -1);
@@ -234,11 +241,21 @@ public final class PathPerformanceAnalyzer {
         distance[startIndex] = 0;
         queue.add(start);
 
+        int bestCheb = exactGoal ? 0 : chebyshev(start, target);
+        int bestSteps = exactGoal ? -1 : 0;
+
         while (!queue.isEmpty()) {
             MapLocation current = queue.removeFirst();
             int currentDistance = distance[map.locationToIndex(current)];
-            if (current.equals(target)) {
-                return currentDistance;
+            if (exactGoal && current.equals(target)) {
+                return new GoalSpec(currentDistance, 0);
+            }
+            if (!exactGoal) {
+                int c = chebyshev(current, target);
+                if (c < bestCheb || (c == bestCheb && currentDistance < bestSteps)) {
+                    bestCheb = c;
+                    bestSteps = currentDistance;
+                }
             }
 
             for (Direction direction : Direction.allDirections()) {
@@ -257,7 +274,7 @@ public final class PathPerformanceAnalyzer {
                 queue.addLast(next);
             }
         }
-        return -1;
+        return exactGoal ? new GoalSpec(-1, 0) : new GoalSpec(bestSteps, bestCheb);
     }
 
     private static void writeTrace(
@@ -377,6 +394,7 @@ public final class PathPerformanceAnalyzer {
         private final MapLocation start;
         private final MapLocation target;
         private final int optimalSteps;
+        private final int goalRadius;
         private int actualSteps;
         private int finishRound;
         private boolean reached;
@@ -386,15 +404,20 @@ public final class PathPerformanceAnalyzer {
         private int maxBytecodesInTurn;
         private int lastMovementRound;
 
-        Segment(Observation assignment, int optimalSteps) {
+        Segment(Observation assignment, int optimalSteps, int goalRadius) {
             this.robotId = assignment.robotId();
             this.assignmentRound = assignment.round();
             this.start = assignment.location();
             this.target = assignment.announcedTarget();
             this.optimalSteps = optimalSteps;
+            this.goalRadius = goalRadius;
             this.finishRound = assignmentRound;
             this.lastMovementRound = assignmentRound;
             addBytecodes(assignment.bytecodesUsed());
+        }
+
+        boolean isAtGoal(MapLocation location) {
+            return chebyshev(location, target) <= goalRadius;
         }
 
         void observe(Observation previous, Observation current) {

@@ -7,6 +7,7 @@ import battlecode.common.MapLocation;
 import battlecode.common.RobotController;
 import battlecode.common.UnitType;
 import hybrid.HybridNavigator;
+import pathplanner.BenchTarget;
 
 /** Fixed 200-round target schedule, shared with the other planner benchmarks. */
 public final class RobotPlayer {
@@ -44,17 +45,32 @@ public final class RobotPlayer {
                     }
                 } else {
                     int epoch = (rc.getRoundNum() - 1) / TARGET_WINDOW_ROUNDS;
+                    boolean reached = false;
                     if (epoch != targetEpoch) {
                         targetEpoch = epoch;
                         target = deterministicTarget(
                                 spawn, rc.getMapWidth(), rc.getMapHeight(), epoch);
                         navigator.reset();
                         rc.setIndicatorString("PATH_TARGET:" + target.x + "," + target.y);
+                    } else if (BenchTarget.isReached(rc, target)) {
+                        reached = true;
+                        rc.setIndicatorString("REACHED");
                     } else {
                         navigator.moveTo(target);
-                        rc.setIndicatorString("LRTA_EXPANDED:" + navigator.getLastExpansionCount());
+                        reached = BenchTarget.isReached(rc, target);
+                        String mode = navigator.isRecovering()
+                                ? "LRTA_RECOVERY:" + navigator.getLastReason() : "BUGNAV";
+                        rc.setIndicatorString(mode + " LRTA_EXPANDED:" + navigator.getLastExpansionCount());
                     }
-                    rc.setIndicatorDot(target, 255, 64, 255);
+                    if (reached) {
+                        rc.setIndicatorDot(target, 0, 220, 80);
+                    } else if (navigator.isRecovering()) {
+                        rc.setIndicatorDot(target, 255, 120, 0);
+                        rc.setIndicatorLine(rc.getLocation(), target, 255, 120, 0);
+                    } else {
+                        rc.setIndicatorDot(target, 255, 64, 255);
+                        rc.setIndicatorLine(rc.getLocation(), target, 0, 200, 255);
+                    }
                 }
             } catch (GameActionException e) {
                 System.out.println("Illegal action on round " + rc.getRoundNum());

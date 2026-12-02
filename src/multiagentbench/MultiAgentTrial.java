@@ -97,10 +97,24 @@ public final class MultiAgentTrial {
                         switch (planner) {
                             case 0 -> bug.moveTo(target);
                             case 1 -> lrta.moveTo(target);
-                            case 2 -> hybrid.moveTo(target);
+                            case 2 -> {
+                                hybrid.moveTo(target);
+                                rc.setIndicatorString(hybrid.isRecovering()
+                                        ? "LRTA_RECOVERY:" + hybrid.getLastReason() : "BUGNAV");
+                            }
                         }
                     }
-                    rc.setIndicatorDot(target, 255, 64, 255);
+                    boolean recovering = planner == 2 && hybrid.isRecovering();
+                    if (recovering) {
+                        rc.setIndicatorDot(target, 255, 120, 0);
+                        rc.setIndicatorLine(rc.getLocation(), target, 255, 120, 0);
+                    } else if (teamA) {
+                        rc.setIndicatorDot(target, 255, 64, 255);
+                        rc.setIndicatorLine(rc.getLocation(), target, 0, 200, 255);
+                    } else {
+                        rc.setIndicatorDot(target, 255, 220, 0);
+                        rc.setIndicatorLine(rc.getLocation(), target, 255, 220, 0);
+                    }
                 }
             } catch (Exception e) {
                 e.printStackTrace();

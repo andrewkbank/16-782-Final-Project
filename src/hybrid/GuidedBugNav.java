@@ -69,7 +69,10 @@ final class GuidedBugNav {
         if (distanceBetweenTargets > 2) {
             resetPathfinding(true);
         } else if (distanceBetweenTargets > 0) {
-            resetPathfinding(false);
+            // Minor target shift: preserve wall-follow state and handedness.
+            minDistToTarget = INF;
+            turnsMovingToObstacle = 0;
+            states.replace(0, emptyStates.length(), emptyStates);
         }
 
         checkForLoop();
@@ -101,22 +104,15 @@ final class GuidedBugNav {
         }
         turnsMovingToObstacle = 0;
         MapLocation intended = current.add(direction);
-        boolean occupied = rc.onTheMap(intended) && rc.canSenseLocation(intended)
-                && rc.sensePassability(intended) && rc.isLocationOccupied(intended);
-        if (occupied && HybridNavigator.TREAT_KING_AS_WALL) {
-            RobotInfo occupant = rc.senseRobotAtLocation(intended);
-            if (occupant != null && occupant.getType() == battlecode.common.UnitType.RAT_KING) {
-                occupied = false; // Let BugNav wall-follow around stationary 3x3 kings.
-            }
-        }
-        robotBlocked = occupied;
-        if (robotBlocked) {
+        if (isMovingRobot(intended)) {
+            robotBlocked = true;
             robotBlocks++;
             if (robotBlocks >= HybridNavigator.ROBOT_BLOCK_PATIENCE) failure = "ROBOT_BLOCK";
             return; // Wait up to ROBOT_BLOCK_PATIENCE-1 eligible decisions before recovery.
         }
         robotBlocks = 0;
         chooseWallFollowSide();
+        if (failure != null || robotBlocked) return;
         if (rotateRight == null) { failure = "SCAN_EXHAUSTED"; return; }
 
         // Try both wall-follow directions if the map edge forces a side swap.
@@ -127,6 +123,12 @@ final class GuidedBugNav {
             }
 
             MapLocation blocked = current.add(direction);
+            if (isMovingRobot(blocked)) {
+                robotBlocked = true;
+                robotBlocks++;
+                if (robotBlocks >= HybridNavigator.ROBOT_BLOCK_PATIENCE) failure = "ROBOT_BLOCK";
+                return;
+            }
             if (!rc.onTheMap(blocked.add(direction))) {
                 rotateRight = !rotateRight;
             } else {
@@ -135,6 +137,21 @@ final class GuidedBugNav {
             direction = rotateRight ? direction.rotateRight() : direction.rotateLeft();
         }
         failure = "SCAN_EXHAUSTED";
+    }
+
+    private boolean isMovingRobot(MapLocation loc) throws GameActionException {
+        if (!rc.onTheMap(loc) || !rc.canSenseLocation(loc)) return false;
+        if (!rc.sensePassability(loc) || !rc.isLocationOccupied(loc)) return false;
+        if (HybridNavigator.TREAT_KING_AS_WALL) {
+            RobotInfo occupant = rc.senseRobotAtLocation(loc);
+            if (occupant != null && (occupant.getType() == battlecode.common.UnitType.RAT_KING
+                    || occupant.getTeam() == rc.getTeam())) {
+                // Wall-follow around stationary kings and step smoothly around friendly rats;
+                // reserve immediate ROBOT_BLOCK -> LRTA* for opposing enemy traffic.
+                return false;
+            }
+        }
+        return true;
     }
 
     public void reset() {
@@ -199,7 +216,7 @@ final class GuidedBugNav {
         else states.setCharAt(code, (char) 1);
     }
 
-    private void chooseWallFollowSide() {
+    private void chooseWallFollowSide() throws GameActionException {
         if (rotateRight != null) {
             return;
         }
@@ -211,10 +228,15 @@ final class GuidedBugNav {
         MapLocation leftLocation = current;
         MapLocation rightLocation = current;
 
+        boolean leftRobot = false, rightRobot = false;
         for (int i = 0; i < 8; i++) {
             left = left.rotateLeft();
             leftLocation = current.add(left);
             if (canStep(left)) {
+                break;
+            }
+            if (isMovingRobot(leftLocation)) {
+                leftRobot = true;
                 break;
             }
         }
@@ -224,22 +246,53 @@ final class GuidedBugNav {
             if (canStep(right)) {
                 break;
             }
+            if (isMovingRobot(rightLocation)) {
+                rightRobot = true;
+                break;
+            }
         }
 
-        boolean leftLegal = canStep(left), rightLegal = canStep(right);
+        boolean leftLegal = canStep(left) || leftRobot;
+        boolean rightLegal = canStep(right) || rightRobot;
         if (!leftLegal && !rightLegal) return;
-        if (!leftLegal) { rotateRight = true; return; }
-        if (!rightLegal) { rotateRight = false; return; }
+        if (!leftLegal) {
+            if (rightRobot) { triggerRobotBlock(); return; }
+            rotateRight = true;
+            return;
+        }
+        if (!rightLegal) {
+            if (leftRobot) { triggerRobotBlock(); return; }
+            rotateRight = false;
+            return;
+        }
         int leftValue = learner.estimate(leftLocation);
         int rightValue = learner.estimate(rightLocation);
+        boolean pickRight;
         if (leftValue == rightValue) {
-            if (suggestedDirection != null) {
-                if (suggestedDirection == left && suggestedDirection != right) { rotateRight = false; return; }
-                if (suggestedDirection == right && suggestedDirection != left) { rotateRight = true; return; }
+            if (suggestedDirection != null && suggestedDirection == left && suggestedDirection != right) {
+                pickRight = false;
+            } else if (suggestedDirection != null && suggestedDirection == right && suggestedDirection != left) {
+                pickRight = true;
+            } else {
+                pickRight = leftLocation.distanceSquaredTo(previousTarget) >= rightLocation.distanceSquaredTo(previousTarget);
             }
-            rotateRight = leftLocation.distanceSquaredTo(previousTarget) >= rightLocation.distanceSquaredTo(previousTarget);
         } else {
-            rotateRight = leftValue > rightValue;
+            pickRight = leftValue > rightValue;
+        }
+        // If the preferred side is blocked by a moving baby rat, do not commit
+        // to orbiting the wrong way around the obstacle; switch to LRTA*.
+        if ((pickRight && rightRobot) || (!pickRight && leftRobot)) {
+            triggerRobotBlock();
+            return;
+        }
+        rotateRight = pickRight;
+    }
+
+    private void triggerRobotBlock() {
+        robotBlocked = true;
+        robotBlocks++;
+        if (robotBlocks >= HybridNavigator.ROBOT_BLOCK_PATIENCE) {
+            failure = "ROBOT_BLOCK";
         }
     }
 }
